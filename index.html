@@ -58,12 +58,12 @@
   .btn-nav{padding:9px 19px}
 
   /* ---------- Hero ---------- */
-  .hero{padding:76px 0 0;position:relative}
+  .hero{padding:64px 0 72px;position:relative;background:linear-gradient(115deg,#e9ebff 0%,#f3efff 42%,#ffe9f4 78%,#fff0f6 100%);overflow:hidden}
   .hero::before{content:"";position:absolute;inset:0;background:
-    radial-gradient(560px 340px at 12% 0%,rgba(99,102,241,.14),transparent 65%),
-    radial-gradient(520px 320px at 88% 6%,rgba(236,72,153,.12),transparent 65%),
-    radial-gradient(460px 300px at 55% 110%,rgba(20,184,166,.10),transparent 65%);
+    radial-gradient(560px 340px at 12% 0%,rgba(99,102,241,.18),transparent 65%),
+    radial-gradient(520px 320px at 88% 6%,rgba(236,72,153,.16),transparent 65%);
     pointer-events:none}
+  .hero::after{content:"";position:absolute;left:-10%;right:-10%;bottom:-130px;height:220px;background:var(--bg);border-radius:50% 50% 0 0;opacity:.55;pointer-events:none}
   .hero .wrap{position:relative}
   .hero-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:52px;align-items:center}
   .hero-badge{display:inline-flex;align-items:center;gap:8px;font-size:.85rem;font-weight:600;color:var(--ink-2);background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:7px 15px;box-shadow:var(--shadow-sm)}
@@ -77,22 +77,24 @@
   .hero-meta span{display:inline-flex;align-items:center;gap:7px}
   .hero-meta svg{width:17px;height:17px;color:var(--indigo)}
 
-  /* Social-style note card */
-  .note-card{background:var(--surface);border:1px solid var(--line);border-radius:28px;box-shadow:var(--shadow);padding:34px 30px 28px;text-align:center;position:relative}
-  .note-card::before{content:"";position:absolute;inset:0 0 auto 0;height:5px;border-radius:28px 28px 0 0;background:var(--grad)}
-  .note-avatar-wrap{position:relative;width:104px;margin:14px auto 0}
-  .note-bubble{position:absolute;left:50%;bottom:calc(100% - 14px);transform:translateX(-50%);background:var(--ink);color:#fff;font-size:.92rem;font-weight:600;line-height:1.4;padding:11px 17px;border-radius:18px;min-width:190px;max-width:260px;box-shadow:0 16px 34px rgba(17,24,39,.28);z-index:2}
-  .note-bubble::after{content:"";position:absolute;left:50%;bottom:-6px;transform:translateX(-50%) rotate(45deg);width:13px;height:13px;background:var(--ink);border-radius:3px}
-  .note-avatar{width:104px;height:104px;border-radius:50%;background:linear-gradient(140deg,var(--indigo),var(--violet) 50%,var(--pink));display:grid;place-items:center;color:#fff;box-shadow:0 18px 38px rgba(139,92,246,.38);border:4px solid #fff}
-  .note-avatar svg{width:46px;height:46px}
-  .note-name{font-family:'Sora';font-weight:700;font-size:1.14rem;margin-top:18px}
-  .note-handle{color:var(--faint);font-size:.9rem;font-weight:500}
-  .note-status{display:inline-flex;align-items:center;gap:8px;margin-top:18px;background:var(--surface-2);border-radius:999px;padding:8px 16px;font-size:.85rem;font-weight:600;color:var(--ink-2)}
-  .note-status svg{width:15px;height:15px;color:var(--violet)}
-  .note-count{margin-top:12px;color:var(--faint);font-size:.82rem;font-weight:500}
+  /* Portrait with daily note bubble */
+  .portrait-wrap{position:relative;max-width:470px;margin-inline:auto;width:100%}
+  .portrait-wrap::before{content:"";position:absolute;inset:9% -7% auto auto;width:88%;aspect-ratio:1;border-radius:50%;background:linear-gradient(140deg,rgba(139,92,246,.5),rgba(236,72,153,.45));filter:blur(2px)}
+  .portrait-wrap::after{content:"";position:absolute;inset:2% -13% auto auto;width:108%;aspect-ratio:1.35;border:2px solid rgba(139,92,246,.35);border-radius:50%;transform:rotate(-18deg);pointer-events:none}
+  .portrait{position:relative;z-index:1;width:100%;height:auto;display:block;filter:drop-shadow(0 30px 44px rgba(99,102,241,.35));
+    -webkit-mask-image:linear-gradient(to bottom,#000 92%,transparent 100%);mask-image:linear-gradient(to bottom,#000 92%,transparent 100%)}
+  .shape{position:absolute;z-index:2;border-radius:12px;animation:floaty 6s ease-in-out infinite}
+  .shape-1{width:40px;height:40px;left:-24px;top:17%;background:linear-gradient(135deg,var(--violet),var(--indigo));transform:rotate(18deg)}
+  .shape-2{width:34px;height:34px;right:-16px;top:46%;background:linear-gradient(135deg,var(--pink),#f472b6);transform:rotate(20deg);animation-delay:1.4s}
+  @keyframes floaty{0%,100%{translate:0 0}50%{translate:0 -13px}}
+  .note-bubble{position:absolute;z-index:3;left:-34px;top:64px;background:var(--ink);color:#fff;font-size:.94rem;font-weight:600;line-height:1.4;padding:12px 18px;border-radius:18px;max-width:250px;box-shadow:0 18px 38px rgba(17,24,39,.30)}
+  .note-bubble::after{content:"";position:absolute;right:34px;bottom:-6px;transform:rotate(45deg);width:13px;height:13px;background:var(--ink);border-radius:3px}
+  .note-pill{position:absolute;z-index:3;left:50%;bottom:26px;transform:translateX(-50%);display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.9);border-radius:999px;padding:9px 17px;font-size:.84rem;font-weight:700;color:var(--ink-2);box-shadow:var(--shadow-sm);white-space:nowrap}
+  .note-pill svg{width:15px;height:15px;color:var(--violet)}
+  .note-count{position:absolute;z-index:3;left:50%;bottom:-4px;transform:translateX(-50%);color:var(--muted);font-size:.8rem;font-weight:600;white-space:nowrap}
 
   /* Social logo row at hero bottom */
-  .social-row{margin-top:58px;border-top:1px solid var(--line);padding:30px 0 34px;display:flex;align-items:center;justify-content:space-between;gap:22px;flex-wrap:wrap}
+  .social-row{margin-top:40px;display:flex;align-items:center;gap:20px;flex-wrap:wrap}
   .social-row p{font-weight:600;color:var(--muted);font-size:.95rem}
   .social-logos{display:flex;gap:14px;flex-wrap:wrap}
   .social-logo{width:54px;height:54px;border-radius:17px;display:grid;place-items:center;color:#fff;box-shadow:var(--shadow-sm);transition:transform .2s,box-shadow .2s}
@@ -188,7 +190,8 @@
     .hero-grid,.about-grid{grid-template-columns:1fr}
     .hobbies{grid-template-columns:repeat(3,1fr)}
     .favorites{grid-template-columns:1fr 1fr}
-    .note-card{max-width:440px;margin-inline:auto;width:100%}
+    .portrait-wrap{max-width:430px}
+    .note-bubble{left:2px;top:44px;max-width:215px}
     .nav-links{display:none}
   }
   @media (max-width:600px){
@@ -237,23 +240,19 @@
           </div>
         </div>
 
-        <!-- Note card: the note text comes from the NOTES list in the script below.
-             It changes automatically every 24 hours. -->
-        <aside class="note-card reveal" aria-label="Maruf's note of the day">
-          <div class="note-avatar-wrap">
-            <div class="note-bubble" id="dailyNote">…</div>
-            <div class="note-avatar" aria-hidden="true">
-              <svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5c1.4-3.4 4.2-5 7.5-5s6.1 1.6 7.5 5"/></svg>
-            </div>
-          </div>
-          <div class="note-name">Mohammad Maruf</div>
-          <div class="note-handle">@itzmaruf_7</div>
-          <div>
-            <span class="note-status">
-              <svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
-              Today's note · changes every 24 hours
-            </span>
-          </div>
+        <!-- Portrait with daily note bubble.
+             The note text comes from the NOTES list in the script below
+             and changes automatically every 24 hours.
+             EDIT: replace maruf.png with your own photo anytime. -->
+        <aside class="portrait-wrap reveal" aria-label="Photo of Mohammad Maruf with his note of the day">
+          <span class="shape shape-1" aria-hidden="true"></span>
+          <span class="shape shape-2" aria-hidden="true"></span>
+          <div class="note-bubble" id="dailyNote">…</div>
+          <img class="portrait" src="maruf.png" alt="Mohammad Maruf wearing sunglasses and a blue shirt">
+          <span class="note-pill">
+            <svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+            Today's note · changes every 24 hours
+          </span>
           <div class="note-count" id="noteCount"></div>
         </aside>
       </div>

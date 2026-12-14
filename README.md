@@ -6,7 +6,7 @@ Live site: https://maruf-portfolio-iota.vercel.app
 
 ## Sections
 
-- **Hero** — name, bio, a social-media-style note card, and Facebook / TikTok / Instagram / Telegram / GitHub logo links at the bottom
+- **Hero** — name, bio, his photo (background removed, `maruf.png`) with a social-media-style daily note bubble, and Facebook / TikTok / Instagram / Telegram / GitHub logo links at the bottom
 - **About** — where he lives, what he does, what he likes
 - **Hobbies** — listening to music, reading books, coding, gaming, writing
 - **Favorites** — favourite music, game, sports team, sports player
