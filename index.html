@@ -3,168 +3,179 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Maruf — My Present, My Dream, My Future</title>
-<meta name="description" content="The personal corner of Maruf — a student from Kurigram, Bangladesh. His present life, his dreams, his future plans and the choices he loves: music, football and games.">
-<meta name="theme-color" content="#14102e">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%238b5cf6'/%3E%3Cstop offset='.55' stop-color='%23ec4899'/%3E%3Cstop offset='1' stop-color='%23f59e0b'/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle cx='50' cy='50' r='40' fill='url(%23g)'/%3E%3Ccircle cx='50' cy='50' r='15' fill='%2314102e'/%3E%3C/svg%3E">
+<title>Mohammad Maruf — Personal Portfolio</title>
+<meta name="description" content="Mohammad Maruf is a student from Kurigram, Bangladesh who loves music, books, coding, gaming and writing.">
+<meta name="theme-color" content="#f3f4f6">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%236366f1'/%3E%3Cstop offset='1' stop-color='%23ec4899'/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle cx='50' cy='50' r='40' fill='url(%23g)'/%3E%3Ccircle cx='50' cy='50' r='15' fill='%23ffffff'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600&family=Inter:wght@400;500;600;700&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet">
 <style>
-  /* Colour-graded palette: deep violet night, sunset pink/orange, teal & sky accents */
   :root{
-    --bg:#14102e;
-    --bg-2:#1b1540;
-    --card:rgba(255,255,255,.055);
-    --card-line:rgba(255,255,255,.12);
-    --ink:#f7f5ff;
-    --muted:#b9b3d9;
-    --faint:#8f88b8;
+    --bg:#f3f4f6;
+    --surface:#ffffff;
+    --surface-2:#eceef2;
+    --ink:#111827;
+    --ink-2:#374151;
+    --muted:#6b7280;
+    --faint:#9ca3af;
+    --line:#e5e7eb;
+    --indigo:#6366f1;
     --violet:#8b5cf6;
     --pink:#ec4899;
     --orange:#f59e0b;
-    --teal:#2dd4bf;
-    --sky:#38bdf8;
-    --green:#4ade80;
-    --radius:24px;
-    --grad:linear-gradient(92deg,var(--violet),var(--pink) 52%,var(--orange));
+    --teal:#14b8a6;
+    --sky:#0ea5e9;
+    --green:#22c55e;
+    --radius:22px;
+    --shadow:0 20px 50px rgba(17,24,39,.09);
+    --shadow-sm:0 8px 26px rgba(17,24,39,.07);
+    --grad:linear-gradient(92deg,var(--indigo),var(--violet) 45%,var(--pink));
   }
   *{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
   html{scroll-behavior:smooth}
   body{font-family:'Inter',system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;font-size:16.5px;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-  ::selection{background:var(--pink);color:#fff}
+  ::selection{background:var(--indigo);color:#fff}
   a{color:inherit;text-decoration:none}
-  a:focus-visible{outline:2px solid var(--sky);outline-offset:3px;border-radius:6px}
-  .wrap{width:min(1140px,92%);margin-inline:auto;position:relative;z-index:1}
-  h1,h2,h3{font-family:'Sora','Inter',sans-serif;line-height:1.12;letter-spacing:-.025em;font-weight:700}
+  a:focus-visible{outline:2px solid var(--indigo);outline-offset:3px;border-radius:6px}
+  .wrap{width:min(1120px,92%);margin-inline:auto}
+  h1,h2,h3{font-family:'Sora','Inter',sans-serif;line-height:1.13;letter-spacing:-.025em;font-weight:700}
   svg.icon{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
-  .grad-text{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
-
-  /* Aurora background glows */
-  .aurora{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
-  .aurora i{position:absolute;border-radius:50%;filter:blur(110px);opacity:.5;display:block}
-  .aurora i:nth-child(1){width:560px;height:560px;background:#5b21b6;top:-220px;left:-160px}
-  .aurora i:nth-child(2){width:480px;height:480px;background:#9d174d;top:8%;right:-200px;opacity:.42}
-  .aurora i:nth-child(3){width:520px;height:520px;background:#0f766e;bottom:-260px;left:22%;opacity:.34}
-  .aurora i:nth-child(4){width:380px;height:380px;background:#b45309;bottom:16%;right:-120px;opacity:.3}
+  .bn{font-family:'Hind Siliguri','Inter',sans-serif}
 
   /* ---------- Navigation ---------- */
-  header{position:sticky;top:0;z-index:50;background:rgba(20,16,46,.78);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid var(--card-line)}
-  .nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:18px 0}
-  .wordmark{font-family:'Sora';font-weight:800;font-size:1.32rem;letter-spacing:-.03em}
+  header{position:sticky;top:0;z-index:50;background:rgba(243,244,246,.88);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:16px 0}
+  .wordmark{font-family:'Sora';font-weight:800;font-size:1.18rem;letter-spacing:-.02em}
   .wordmark span{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
-  .nav-links{display:flex;gap:30px;font-size:.94rem;font-weight:500;color:var(--muted)}
-  .nav-links a:hover{color:#fff}
-  .btn{display:inline-flex;align-items:center;gap:9px;padding:13px 26px;border-radius:999px;font-weight:600;font-size:.96rem;border:1px solid transparent;transition:transform .2s,box-shadow .2s;cursor:pointer;white-space:nowrap}
-  .btn svg{width:17px;height:17px}
+  .nav-links{display:flex;gap:28px;font-size:.94rem;font-weight:500;color:var(--muted)}
+  .nav-links a:hover{color:var(--ink)}
+  .btn{display:inline-flex;align-items:center;gap:9px;padding:12px 24px;border-radius:999px;font-weight:600;font-size:.95rem;border:1px solid transparent;transition:transform .2s,box-shadow .2s;cursor:pointer;white-space:nowrap}
+  .btn svg{width:18px;height:18px}
   .btn:hover{transform:translateY(-2px)}
-  .btn-grad{background:var(--grad);color:#fff;box-shadow:0 14px 34px rgba(236,72,153,.35)}
-  .btn-ghost{background:rgba(255,255,255,.05);color:var(--ink);border-color:var(--card-line)}
-  .btn-ghost:hover{border-color:rgba(255,255,255,.4)}
-  .btn-nav{padding:10px 20px}
+  .btn-grad{background:var(--grad);color:#fff;box-shadow:0 12px 28px rgba(139,92,246,.32)}
+  .btn-ghost{background:var(--surface);color:var(--ink);border-color:var(--line)}
+  .btn-nav{padding:9px 19px}
 
   /* ---------- Hero ---------- */
-  .hero{padding:92px 0 76px;text-align:center;position:relative}
-  .hero-badge{display:inline-flex;align-items:center;gap:9px;font-size:.86rem;font-weight:600;color:var(--muted);background:var(--card);border:1px solid var(--card-line);border-radius:999px;padding:8px 18px}
-  .hero-badge svg{width:16px;height:16px;color:var(--orange)}
-  .hero h1{font-size:clamp(2.9rem,7.4vw,5.2rem);font-weight:800;margin:28px auto 22px;max-width:52rem}
-  .hero .lead{font-size:1.16rem;color:var(--muted);max-width:38rem;margin-inline:auto}
-  .hero .lead b{color:#fff;font-weight:600}
-  .hero-cta{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-top:36px}
-  .hero-chips{display:flex;gap:11px;flex-wrap:wrap;justify-content:center;margin-top:48px}
-  .chip{display:inline-flex;align-items:center;gap:9px;font-weight:600;font-size:.92rem;background:var(--card);border:1px solid var(--card-line);border-radius:999px;padding:10px 19px;transition:transform .2s}
-  .chip:hover{transform:translateY(-3px) rotate(-1deg)}
-  .chip svg{width:18px;height:18px}
-  .chip.c-violet svg{color:var(--violet)} .chip.c-pink svg{color:var(--pink)}
-  .chip.c-orange svg{color:var(--orange)} .chip.c-teal svg{color:var(--teal)}
-  .chip.c-sky svg{color:var(--sky)} .chip.c-green svg{color:var(--green)}
+  .hero{padding:76px 0 0;position:relative}
+  .hero::before{content:"";position:absolute;inset:0;background:
+    radial-gradient(560px 340px at 12% 0%,rgba(99,102,241,.14),transparent 65%),
+    radial-gradient(520px 320px at 88% 6%,rgba(236,72,153,.12),transparent 65%),
+    radial-gradient(460px 300px at 55% 110%,rgba(20,184,166,.10),transparent 65%);
+    pointer-events:none}
+  .hero .wrap{position:relative}
+  .hero-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:52px;align-items:center}
+  .hero-badge{display:inline-flex;align-items:center;gap:8px;font-size:.85rem;font-weight:600;color:var(--ink-2);background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:7px 15px;box-shadow:var(--shadow-sm)}
+  .hero-badge .dot{width:8px;height:8px;border-radius:50%;background:var(--green);animation:pulse 2.2s infinite}
+  @keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
+  .hero h1{font-size:clamp(2.8rem,6.6vw,4.7rem);font-weight:800;margin:24px 0 18px}
+  .hero h1 .grad{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .bio{font-size:1.14rem;color:var(--muted);max-width:32rem}
+  .bio b{color:var(--ink);font-weight:600}
+  .hero-meta{display:flex;gap:20px;flex-wrap:wrap;margin-top:26px;color:var(--muted);font-size:.93rem;font-weight:500}
+  .hero-meta span{display:inline-flex;align-items:center;gap:7px}
+  .hero-meta svg{width:17px;height:17px;color:var(--indigo)}
 
-  /* Floating symbols */
-  .float-sym{position:absolute;color:rgba(255,255,255,.16);animation:floaty 7s ease-in-out infinite;pointer-events:none}
-  .float-sym svg{width:100%;height:100%}
-  @keyframes floaty{0%,100%{transform:translateY(0) rotate(-4deg)}50%{transform:translateY(-16px) rotate(5deg)}}
+  /* Social-style note card */
+  .note-card{background:var(--surface);border:1px solid var(--line);border-radius:28px;box-shadow:var(--shadow);padding:34px 30px 28px;text-align:center;position:relative}
+  .note-card::before{content:"";position:absolute;inset:0 0 auto 0;height:5px;border-radius:28px 28px 0 0;background:var(--grad)}
+  .note-avatar-wrap{position:relative;width:104px;margin:14px auto 0}
+  .note-bubble{position:absolute;left:50%;bottom:calc(100% - 14px);transform:translateX(-50%);background:var(--ink);color:#fff;font-size:.92rem;font-weight:600;line-height:1.4;padding:11px 17px;border-radius:18px;min-width:190px;max-width:260px;box-shadow:0 16px 34px rgba(17,24,39,.28);z-index:2}
+  .note-bubble::after{content:"";position:absolute;left:50%;bottom:-6px;transform:translateX(-50%) rotate(45deg);width:13px;height:13px;background:var(--ink);border-radius:3px}
+  .note-avatar{width:104px;height:104px;border-radius:50%;background:linear-gradient(140deg,var(--indigo),var(--violet) 50%,var(--pink));display:grid;place-items:center;color:#fff;box-shadow:0 18px 38px rgba(139,92,246,.38);border:4px solid #fff}
+  .note-avatar svg{width:46px;height:46px}
+  .note-name{font-family:'Sora';font-weight:700;font-size:1.14rem;margin-top:18px}
+  .note-handle{color:var(--faint);font-size:.9rem;font-weight:500}
+  .note-status{display:inline-flex;align-items:center;gap:8px;margin-top:18px;background:var(--surface-2);border-radius:999px;padding:8px 16px;font-size:.85rem;font-weight:600;color:var(--ink-2)}
+  .note-status svg{width:15px;height:15px;color:var(--violet)}
+  .note-count{margin-top:12px;color:var(--faint);font-size:.82rem;font-weight:500}
+
+  /* Social logo row at hero bottom */
+  .social-row{margin-top:58px;border-top:1px solid var(--line);padding:30px 0 34px;display:flex;align-items:center;justify-content:space-between;gap:22px;flex-wrap:wrap}
+  .social-row p{font-weight:600;color:var(--muted);font-size:.95rem}
+  .social-logos{display:flex;gap:14px;flex-wrap:wrap}
+  .social-logo{width:54px;height:54px;border-radius:17px;display:grid;place-items:center;color:#fff;box-shadow:var(--shadow-sm);transition:transform .2s,box-shadow .2s}
+  .social-logo svg{width:26px;height:26px}
+  .social-logo:hover{transform:translateY(-4px) rotate(-3deg);box-shadow:var(--shadow)}
+  .sl-facebook{background:#1877f2}
+  .sl-tiktok{background:#111827}
+  .sl-instagram{background:linear-gradient(45deg,#f59e0b,#ec4899 55%,#8b5cf6)}
+  .sl-telegram{background:#229ed9}
+  .sl-github{background:#24292f}
 
   /* ---------- Sections ---------- */
-  section{padding:88px 0 0;position:relative}
-  .section-head{max-width:42rem;margin-bottom:44px}
-  .section-head.center{margin-inline:auto;text-align:center}
-  .kicker{display:inline-flex;align-items:center;gap:10px;font-size:.8rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:16px}
-  .kicker svg{width:17px;height:17px}
-  .section-head h2{font-size:clamp(2rem,4.8vw,3rem);font-weight:800}
-  .section-head p{color:var(--muted);margin-top:14px;font-size:1.05rem}
+  section{padding:84px 0 0}
+  .section-head{max-width:40rem;margin-bottom:42px}
+  .kicker{display:inline-flex;align-items:center;gap:10px;font-size:.8rem;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:var(--muted);margin-bottom:15px}
+  .kicker::before{content:"";width:26px;height:3px;border-radius:3px;background:var(--grad)}
+  .section-head h2{font-size:clamp(2rem,4.6vw,2.85rem);font-weight:800}
+  .section-head p{color:var(--muted);margin-top:13px;font-size:1.04rem}
 
-  .grid-2{display:grid;grid-template-columns:1fr 1fr;gap:22px}
-  .grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
-  .card{background:var(--card);border:1px solid var(--card-line);border-radius:var(--radius);padding:32px;backdrop-filter:blur(8px);transition:transform .25s,border-color .25s;position:relative;overflow:hidden}
-  .card:hover{transform:translateY(-5px);border-color:rgba(255,255,255,.28)}
-  .card::before{content:"";position:absolute;inset:0 0 auto 0;height:4px;background:var(--accent,var(--grad))}
-  .card h3{font-size:1.28rem;margin-bottom:10px}
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:32px;box-shadow:var(--shadow-sm);transition:transform .25s,box-shadow .25s;position:relative;overflow:hidden}
+  .card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+  .card h3{font-size:1.26rem;margin-bottom:10px}
   .card p{color:var(--muted);font-size:.98rem}
-  .icon-badge{width:56px;height:56px;border-radius:18px;display:grid;place-items:center;margin-bottom:20px;color:#fff;background:var(--accent,var(--grad));box-shadow:0 14px 30px rgba(0,0,0,.35)}
-  .icon-badge svg{width:27px;height:27px}
-  .a-violet{--accent:linear-gradient(135deg,#8b5cf6,#6366f1)}
+  .icon-badge{width:54px;height:54px;border-radius:16px;display:grid;place-items:center;margin-bottom:20px;color:#fff;background:var(--accent,var(--grad));box-shadow:0 12px 26px rgba(17,24,39,.18)}
+  .icon-badge svg{width:26px;height:26px}
+  .a-indigo{--accent:linear-gradient(135deg,#6366f1,#8b5cf6)}
   .a-pink{--accent:linear-gradient(135deg,#ec4899,#f43f5e)}
   .a-orange{--accent:linear-gradient(135deg,#f59e0b,#f97316)}
-  .a-teal{--accent:linear-gradient(135deg,#2dd4bf,#0ea5e9)}
-  .a-sky{--accent:linear-gradient(135deg,#38bdf8,#818cf8)}
-  .a-green{--accent:linear-gradient(135deg,#4ade80,#14b8a6)}
+  .a-teal{--accent:linear-gradient(135deg,#14b8a6,#0ea5e9)}
+  .a-green{--accent:linear-gradient(135deg,#22c55e,#14b8a6)}
+  .a-sky{--accent:linear-gradient(135deg,#0ea5e9,#6366f1)}
 
-  /* Present */
-  .present-lead{font-size:1.22rem;line-height:1.75;color:var(--muted);max-width:46rem}
-  .present-lead b{color:#fff;font-weight:600}
-  .present-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:40px}
+  /* About */
+  .about-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:22px}
+  .about-main p{font-size:1.05rem;color:var(--muted)}
+  .about-main p+p{margin-top:16px}
+  .about-main p b{color:var(--ink);font-weight:600}
+  .fact{display:flex;justify-content:space-between;gap:18px;padding:15px 0;border-bottom:1px solid var(--line);font-size:.97rem}
+  .fact:last-child{border-bottom:none}
+  .fact span{color:var(--muted);display:inline-flex;align-items:center;gap:9px}
+  .fact span svg{width:17px;height:17px;color:var(--indigo)}
+  .fact b{font-weight:600;text-align:right}
 
-  /* Dream banner */
-  .dream-banner{border-radius:30px;padding:58px 52px;background:linear-gradient(120deg,#4c1d95,#9d174d 55%,#b45309);position:relative;overflow:hidden;box-shadow:0 30px 70px rgba(157,23,77,.35)}
-  .dream-banner .ghost{position:absolute;right:-30px;top:-40px;width:280px;height:280px;color:rgba(255,255,255,.14);stroke-width:1}
-  .dream-banner small{letter-spacing:.16em;text-transform:uppercase;font-size:.78rem;font-weight:700;color:#fbcfe8}
-  .dream-banner h3{font-size:clamp(1.7rem,4vw,2.5rem);font-weight:800;max-width:38rem;margin:16px 0 14px;position:relative;z-index:1}
-  .dream-banner p{color:#f5d0fe;max-width:36rem;position:relative;z-index:1}
+  /* Hobbies */
+  .hobbies{display:grid;grid-template-columns:repeat(5,1fr);gap:18px}
+  .hobby{text-align:center;padding:30px 20px}
+  .hobby .icon-badge{margin-inline:auto}
+  .hobby h3{font-size:1.08rem}
+  .hobby p{font-size:.92rem}
 
-  /* Future timeline */
-  .timeline{position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-  .timeline::before{content:"";position:absolute;top:27px;left:6%;right:6%;height:3px;border-radius:3px;background:var(--grad);opacity:.55}
-  .moment{position:relative;padding-top:0}
-  .moment-dot{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;color:#fff;background:var(--accent,var(--grad));margin-bottom:22px;position:relative;z-index:1;box-shadow:0 14px 30px rgba(0,0,0,.4);border:4px solid var(--bg)}
-  .moment-dot svg{width:25px;height:25px}
-  .moment small{font-size:.78rem;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:var(--faint)}
-  .moment h3{font-size:1.3rem;margin:9px 0 10px}
-  .moment p{color:var(--muted);font-size:.98rem}
-  .moment ul{list-style:none;margin-top:16px;display:grid;gap:9px;font-size:.95rem;color:var(--ink);font-weight:500}
-  .moment ul li{display:flex;gap:10px;align-items:flex-start}
-  .moment ul svg{width:17px;height:17px;margin-top:3px;color:var(--teal)}
+  /* Favorites */
+  .favorites{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+  .favorite{min-height:238px;display:flex;flex-direction:column}
+  .favorite::before{content:"";position:absolute;inset:0 0 auto 0;height:5px;background:var(--accent,var(--grad))}
+  .favorite .ghost{position:absolute;right:-14px;bottom:-18px;width:118px;height:118px;color:var(--surface-2);stroke-width:1.1}
+  .favorite small{font-size:.76rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--faint)}
+  .favorite h3{font-size:1.4rem;margin:11px 0 8px;position:relative;z-index:1}
+  .favorite p{position:relative;z-index:1}
 
-  /* Choices */
-  .choices{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
-  .choice{min-height:250px;display:flex;flex-direction:column}
-  .choice .ghost{position:absolute;right:-14px;bottom:-18px;width:124px;height:124px;color:rgba(255,255,255,.07);stroke-width:1.1}
-  .choice small{font-size:.76rem;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:var(--faint)}
-  .choice h3{font-size:1.42rem;margin:12px 0 9px;position:relative;z-index:1}
-  .choice p{position:relative;z-index:1}
+  /* Quotes */
+  .quotes{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+  .quote-card{padding:36px}
+  .quote-mark{font-family:'Sora';font-size:3.2rem;font-weight:800;line-height:.6;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;display:block;margin-bottom:20px}
+  .quote-card blockquote{font-size:1.22rem;line-height:1.65;font-weight:500;color:var(--ink-2)}
+  .quote-card cite{display:block;margin-top:20px;font-style:normal;font-size:.9rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--faint)}
 
-  /* Beliefs */
-  .beliefs{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
-  .belief{text-align:center;padding:34px 24px}
-  .belief .icon-badge{margin-inline:auto}
-  .belief h3{font-size:1.12rem}
-  .motto{margin-top:44px;text-align:center;font-family:'Sora';font-size:clamp(1.35rem,3.4vw,2rem);font-weight:700;line-height:1.4;max-width:44rem;margin-inline:auto}
-  .motto .mark{color:var(--pink)}
+  /* Contact */
+  .contact{padding-bottom:88px}
+  .contact-box{background:var(--ink);color:#f9fafb;border-radius:30px;padding:60px 54px;text-align:center;position:relative;overflow:hidden;box-shadow:var(--shadow)}
+  .contact-box::before{content:"";position:absolute;inset:0;background:
+    radial-gradient(440px 260px at 8% 0%,rgba(99,102,241,.4),transparent 65%),
+    radial-gradient(440px 260px at 94% 100%,rgba(34,197,94,.32),transparent 65%)}
+  .contact-box>*{position:relative;z-index:1}
+  .contact-box h2{font-size:clamp(2rem,5vw,3.1rem);font-weight:800;max-width:36rem;margin-inline:auto}
+  .contact-box p{color:#c7cbd6;margin:17px auto 34px;max-width:31rem}
+  .btn-whatsapp{background:#25d366;color:#06281a;box-shadow:0 16px 36px rgba(37,211,102,.35);font-size:1.02rem;padding:15px 32px}
+  .btn-whatsapp svg{width:22px;height:22px}
 
-  /* Connect */
-  .contact{padding-bottom:92px}
-  .contact-box{border-radius:30px;padding:64px 56px;text-align:center;background:linear-gradient(130deg,#312e81,#701a75 55%,#9a3412);position:relative;overflow:hidden;box-shadow:0 30px 70px rgba(112,26,117,.4)}
-  .contact-box .ghost{position:absolute;color:rgba(255,255,255,.12);stroke-width:1}
-  .contact-box h2{font-size:clamp(2.1rem,5vw,3.3rem);font-weight:800;max-width:38rem;margin-inline:auto;position:relative;z-index:1}
-  .contact-box>p{color:#e9d5ff;margin:18px auto 36px;max-width:32rem;position:relative;z-index:1}
-  .socials{display:flex;gap:13px;flex-wrap:wrap;justify-content:center;position:relative;z-index:1}
-  .social{display:inline-flex;align-items:center;gap:10px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:13px 24px;font-weight:600;font-size:.96rem;transition:transform .2s,background .2s,color .2s}
-  .social svg{width:20px;height:20px}
-  .social:hover{background:#fff;color:#312e81;transform:translateY(-3px)}
-  footer{border-top:1px solid var(--card-line);padding:34px 0 42px;color:var(--muted);font-size:.93rem;position:relative;z-index:1}
-  .footer-row{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
-  .footer-row .wordmark{color:var(--ink);font-size:1.12rem}
-  .to-top{display:inline-flex;align-items:center;gap:7px;font-weight:600;color:var(--ink)}
-  .to-top svg{width:16px;height:16px}
+  /* Footer */
+  footer{border-top:1px solid var(--line);background:var(--surface);padding:38px 0 42px;text-align:center}
+  .copyright{font-family:'Sora';font-weight:800;font-size:1.25rem;letter-spacing:-.01em}
+  .copyright .grad{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .footer-note{color:var(--faint);font-size:.9rem;margin-top:8px;font-weight:500}
 
   .reveal{opacity:0;transform:translateY(24px);transition:opacity .65s ease,transform .65s ease}
   .reveal.visible{opacity:1;transform:none}
@@ -174,309 +185,424 @@
     html{scroll-behavior:auto}
   }
   @media (max-width:960px){
-    .grid-4,.present-grid,.choices,.beliefs{grid-template-columns:1fr 1fr}
-    .timeline{grid-template-columns:1fr}
-    .timeline::before{display:none}
+    .hero-grid,.about-grid{grid-template-columns:1fr}
+    .hobbies{grid-template-columns:repeat(3,1fr)}
+    .favorites{grid-template-columns:1fr 1fr}
+    .note-card{max-width:440px;margin-inline:auto;width:100%}
     .nav-links{display:none}
-    .float-sym{display:none}
   }
   @media (max-width:600px){
-    section{padding-top:64px}
-    .hero{padding:56px 0 56px}
-    .grid-2,.grid-4,.present-grid,.choices,.beliefs{grid-template-columns:1fr}
-    .dream-banner,.contact-box{padding:42px 26px}
+    section{padding-top:62px}
+    .hero{padding-top:48px}
+    .hobbies{grid-template-columns:1fr 1fr}
+    .favorites,.quotes{grid-template-columns:1fr}
+    .contact-box{padding:44px 26px}
     .btn-nav{display:none}
+    .social-row{justify-content:center;text-align:center}
   }
 </style>
 </head>
 <body>
-<div class="aurora" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
 
 <header>
   <div class="wrap nav">
-    <a class="wordmark" href="#top">Maruf<span>.</span></a>
+    <a class="wordmark" href="#top">Mohammad Maruf<span>.</span></a>
     <nav class="nav-links" aria-label="Main">
-      <a href="#present">Present</a>
-      <a href="#dream">Dream</a>
-      <a href="#future">Future</a>
-      <a href="#choices">My Choices</a>
-      <a href="#beliefs">Beliefs</a>
+      <a href="#about">About</a>
+      <a href="#hobbies">Hobbies</a>
+      <a href="#favorites">Favorites</a>
+      <a href="#quotes">Quotes</a>
+      <a href="#contact">Contact</a>
     </nav>
-    <a class="btn btn-grad btn-nav" href="#connect">Say hello
+    <a class="btn btn-grad btn-nav" href="#contact">Say hello
       <svg class="icon" viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
   </div>
 </header>
 
 <main id="top">
 
-  <!-- HERO -->
+  <!-- ================= HERO ================= -->
   <div class="hero">
-    <span class="float-sym" style="width:54px;height:54px;left:7%;top:16%"><svg class="icon" viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></span>
-    <span class="float-sym" style="width:62px;height:62px;right:8%;top:12%;animation-delay:1.2s"><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7l3 2.2-1.1 3.6h-3.8L9 9.2 12 7zM12 3v4M21 10l-6-.8M17.5 20l-3.6-7.2M6.5 20l3.6-7.2M3 10l6-.8"/></svg></span>
-    <span class="float-sym" style="width:44px;height:44px;left:13%;bottom:14%;animation-delay:2s"><svg class="icon" viewBox="0 0 24 24"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3z"/><path d="M19 15l.9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9L19 15z"/></svg></span>
-    <span class="float-sym" style="width:50px;height:50px;right:13%;bottom:18%;animation-delay:.6s"><svg class="icon" viewBox="0 0 24 24"><path d="M20 13.5A8.5 8.5 0 1 1 10.5 4a7 7 0 0 0 9.5 9.5z"/><path d="M17 4l.6 1.6L19.2 6.2l-1.6.6L17 8.4l-.6-1.6-1.6-.6 1.6-.6L17 4z"/></svg></span>
-
     <div class="wrap">
-      <span class="hero-badge">
-        <svg class="icon" viewBox="0 0 24 24"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
-        Kurigram, Bangladesh · Student · Dreamer
-      </span>
-      <h1>Hello, I'm <span class="grad-text">Maruf.</span><br>This is my story.</h1>
-      <p class="lead">Not a company. Not a brand. Just <b>a student with big dreams</b>, living his present honestly, and building his future one small day at a time.</p>
-      <div class="hero-cta">
-        <a class="btn btn-grad" href="#present">My present
-          <svg class="icon" viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
-        <a class="btn btn-ghost" href="#dream">My dream</a>
+      <div class="hero-grid">
+        <div>
+          <span class="hero-badge"><span class="dot"></span>Welcome to my personal corner</span>
+          <h1>Mohammad<br><span class="grad">Maruf</span></h1>
+          <!-- EDIT: bio -->
+          <p class="bio">Student from <b>Kurigram, Bangladesh</b>. I love music, books, coding, games and writing — living simple, learning every day, and dreaming big.</p>
+          <div class="hero-meta">
+            <span><svg class="icon" viewBox="0 0 24 24"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>Kurigram, Bangladesh</span>
+            <span><svg class="icon" viewBox="0 0 24 24"><path d="M22 9L12 4 2 9l10 5 10-5z"/><path d="M6 11.5V16c0 1.7 2.7 3 6 3s6-1.3 6-3v-4.5"/></svg>Student</span>
+            <span><svg class="icon" viewBox="0 0 24 24"><path d="M12 21C7 16.5 3 13.3 3 9.3A4.8 4.8 0 0 1 12 6a4.8 4.8 0 0 1 9 3.3c0 4-4 7.2-9 11.7z"/></svg>Music · Books · Code · Games</span>
+          </div>
+        </div>
+
+        <!-- Note card: the note text comes from the NOTES list in the script below.
+             It changes automatically every 24 hours. -->
+        <aside class="note-card reveal" aria-label="Maruf's note of the day">
+          <div class="note-avatar-wrap">
+            <div class="note-bubble" id="dailyNote">…</div>
+            <div class="note-avatar" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5c1.4-3.4 4.2-5 7.5-5s6.1 1.6 7.5 5"/></svg>
+            </div>
+          </div>
+          <div class="note-name">Mohammad Maruf</div>
+          <div class="note-handle">@itzmaruf_7</div>
+          <div>
+            <span class="note-status">
+              <svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+              Today's note · changes every 24 hours
+            </span>
+          </div>
+          <div class="note-count" id="noteCount"></div>
+        </aside>
       </div>
-      <div class="hero-chips">
-        <span class="chip c-pink"><svg class="icon" viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>Music lover</span>
-        <span class="chip c-green"><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7l3 2.2-1.1 3.6h-3.8L9 9.2 12 7zM12 3v4M21 10l-6-.8M17.5 20l-3.6-7.2M6.5 20l3.6-7.2M3 10l6-.8"/></svg>Football fan</span>
-        <span class="chip c-violet"><svg class="icon" viewBox="0 0 24 24"><path d="M6 9h12a4.5 4.5 0 0 1 4.4 5.4l-.7 2.6a3 3 0 0 1-5.3 1.2L14.6 16H9.4l-1.8 2.2a3 3 0 0 1-5.3-1.2l-.7-2.6A4.5 4.5 0 0 1 6 9z"/><path d="M7.5 12v3M6 13.5h3"/><circle cx="16" cy="12.5" r=".6" fill="currentColor"/><circle cx="18.2" cy="14.5" r=".6" fill="currentColor"/></svg>Gamer</span>
-        <span class="chip c-orange"><svg class="icon" viewBox="0 0 24 24"><path d="M5 15c-1.5 1.2-2 5-2 5s3.8-.5 5-2M14 4c3-2 7-2 7-2s0 4-2 7l-8 8H7v-4l7-9z"/><circle cx="15" cy="9" r="2"/></svg>Future builder</span>
-        <span class="chip c-teal"><svg class="icon" viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V2H6.5A2.5 2.5 0 0 0 4 4.5v15z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg>Always learning</span>
+
+      <!-- Social logos at the very bottom of the hero.
+           EDIT: replace the TikTok and Telegram usernames with your real ones. -->
+      <div class="social-row">
+        <p>Find me on</p>
+        <div class="social-logos">
+          <a class="social-logo sl-facebook" href="https://www.facebook.com/profile.php?id=61596233324912" target="_blank" rel="noopener" aria-label="Facebook">
+            <svg class="icon" viewBox="0 0 24 24" style="fill:currentColor;stroke:none"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2.1-.1-2.1 0-3.6 1.3-3.6 3.7V11H8.3v3h2.4v7h2.8z"/></svg>
+          </a>
+          <a class="social-logo sl-tiktok" href="https://www.tiktok.com/@yourusername" target="_blank" rel="noopener" aria-label="TikTok">
+            <svg class="icon" viewBox="0 0 24 24" style="fill:currentColor;stroke:none"><path d="M16.6 3c.4 2.2 1.8 3.6 4.1 3.9v3c-1.6 0-3-.5-4.1-1.3v6.6c0 3.5-2.4 5.8-5.7 5.8A5.6 5.6 0 0 1 5.3 15c0-3.2 2.6-5.7 6-5.5v3.1c-1.6-.3-3 .8-3 2.4 0 1.4 1.1 2.5 2.6 2.5 1.6 0 2.7-1.1 2.7-3V3h3z"/></svg>
+          </a>
+          <a class="social-logo sl-instagram" href="https://www.instagram.com/itzmaruf_7" target="_blank" rel="noopener" aria-label="Instagram">
+            <svg class="icon" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".8" fill="currentColor" stroke="none"/></svg>
+          </a>
+          <a class="social-logo sl-telegram" href="https://t.me/yourusername" target="_blank" rel="noopener" aria-label="Telegram">
+            <svg class="icon" viewBox="0 0 24 24" style="fill:currentColor;stroke:none"><path d="M21.9 4.6L19 19.3c-.2 1-.8 1.2-1.6.8l-4.5-3.3-2.2 2.1c-.2.2-.4.4-.9.4l.3-4.6 8.4-7.6c.4-.3-.1-.5-.6-.2L7.6 13.2 3.1 11.8c-1-.3-1-1 .2-1.4l17.5-6.7c.8-.3 1.5.2 1.1.9z"/></svg>
+          </a>
+          <a class="social-logo sl-github" href="https://github.com/MaRuFx7" target="_blank" rel="noopener" aria-label="GitHub">
+            <svg class="icon" viewBox="0 0 24 24" style="fill:currentColor;stroke:none"><path d="M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.86 10.93c.58.1.79-.25.79-.55v-2.15c-3.2.7-3.87-1.36-3.87-1.36-.53-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 1.28.41.36.78 1.06 0 2.15 0 .55-.21.65-.79.55A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5z"/></svg>
+          </a>
+        </div>
       </div>
     </div>
   </div>
 
-  <!-- PRESENT -->
-  <section id="present">
+  <!-- ================= ABOUT ================= -->
+  <section id="about">
     <div class="wrap">
       <div class="section-head reveal">
-        <span class="kicker"><svg class="icon" viewBox="0 0 24 24" style="color:var(--orange)"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>My present</span>
-        <h2>Where I am <span class="grad-text">right now.</span></h2>
+        <span class="kicker">About me</span>
+        <h2>A little about my life</h2>
       </div>
-      <p class="present-lead reveal">Right now, I'm a <b>student in Kurigram, Bangladesh</b> — studying, learning, and figuring out who I want to become. My days are simple, but my mind is always busy: new ideas, new questions, and small digital things I create for the joy of it, with a little help from AI. <b>The present may be small, but it's where every big future begins.</b></p>
-
-      <div class="present-grid">
-        <article class="card a-sky reveal">
-          <div class="icon-badge"><svg class="icon" viewBox="0 0 24 24"><path d="M22 9L12 4 2 9l10 5 10-5z"/><path d="M6 11.5V16c0 1.7 2.7 3 6 3s6-1.3 6-3v-4.5"/></svg></div>
-          <h3>Student life</h3>
-          <p>Classes, books and exams — building my foundation, one lesson at a time.</p>
+      <div class="about-grid">
+        <article class="card about-main reveal">
+          <!-- EDIT: about text -->
+          <p>I'm <b>Mohammad Maruf</b>, a student living in <b>Kurigram, Bangladesh</b>. My life is simple — study, family, friends, and a head full of ideas that never really switches off.</p>
+          <p>In my free time I build small websites, bots and apps with the help of AI, just because I enjoy creating things. I also love listening to music, reading books, playing games and writing down my thoughts.</p>
+          <p>I believe a person is known by what he loves and what he dreams of — so this page is exactly that: <b>my life, my choices, my words.</b></p>
         </article>
-        <article class="card a-green reveal">
-          <div class="icon-badge"><svg class="icon" viewBox="0 0 24 24"><path d="M3 10.5L12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M9.5 21v-6h5v6"/></svg></div>
-          <h3>Small-town roots</h3>
-          <p>Kurigram is home. Simple life, real people, and values I'll carry everywhere.</p>
-        </article>
-        <article class="card a-violet reveal">
-          <div class="icon-badge"><svg class="icon" viewBox="0 0 24 24"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-4 10.5c.8.7 1 1.5 1 2.5h6c0-1 .2-1.8 1-2.5A6 6 0 0 0 12 3z"/></svg></div>
-          <h3>Curious mind</h3>
-          <p>I ask "how does this work?" about everything — then I try to build it myself.</p>
-        </article>
-        <article class="card a-pink reveal">
-          <div class="icon-badge"><svg class="icon" viewBox="0 0 24 24"><path d="M12 21C7 16.5 3 13.3 3 9.3A4.8 4.8 0 0 1 12 6a4.8 4.8 0 0 1 9 3.3c0 4-4 7.2-9 11.7z"/></svg></div>
-          <h3>Simple joys</h3>
-          <p>Music in my ears, football on match day, a good game at night. That's enough.</p>
+        <article class="card reveal">
+          <div class="fact">
+            <span><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5c1.4-3.4 4.2-5 7.5-5s6.1 1.6 7.5 5"/></svg>Name</span>
+            <b>Mohammad Maruf</b>
+          </div>
+          <div class="fact">
+            <span><svg class="icon" viewBox="0 0 24 24"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>Lives in</span>
+            <b>Kurigram, Bangladesh</b>
+          </div>
+          <div class="fact">
+            <span><svg class="icon" viewBox="0 0 24 24"><path d="M22 9L12 4 2 9l10 5 10-5z"/><path d="M6 11.5V16c0 1.7 2.7 3 6 3s6-1.3 6-3v-4.5"/></svg>Currently</span>
+            <b>Student</b>
+          </div>
+          <div class="fact">
+            <span><svg class="icon" viewBox="0 0 24 24"><path d="M12 21C7 16.5 3 13.3 3 9.3A4.8 4.8 0 0 1 12 6a4.8 4.8 0 0 1 9 3.3c0 4-4 7.2-9 11.7z"/></svg>Loves</span>
+            <b>Music, books, code, games</b>
+          </div>
+          <div class="fact">
+            <span><svg class="icon" viewBox="0 0 24 24"><path d="M20 13.5A8.5 8.5 0 1 1 10.5 4a7 7 0 0 0 9.5 9.5z"/></svg>Dream</span>
+            <b>Build things that help people</b>
+          </div>
         </article>
       </div>
     </div>
   </section>
 
-  <!-- DREAM -->
-  <section id="dream">
+  <!-- ================= HOBBIES ================= -->
+  <section id="hobbies">
     <div class="wrap">
       <div class="section-head reveal">
-        <span class="kicker"><svg class="icon" viewBox="0 0 24 24" style="color:var(--pink)"><path d="M20 13.5A8.5 8.5 0 1 1 10.5 4a7 7 0 0 0 9.5 9.5z"/></svg>My dream</span>
-        <h2>What I dream of <span class="grad-text">becoming.</span></h2>
-        <p>Dreams are free — so I dream honestly, and then I work quietly to deserve them.</p>
+        <span class="kicker">Hobbies</span>
+        <h2>Things I love doing</h2>
+        <p>My free time has five favourite ways to disappear.</p>
       </div>
-
-      <div class="dream-banner reveal">
-        <svg class="icon ghost" viewBox="0 0 24 24"><path d="M5 15c-1.5 1.2-2 5-2 5s3.8-.5 5-2M14 4c3-2 7-2 7-2s0 4-2 7l-8 8H7v-4l7-9z"/><circle cx="15" cy="9" r="2"/></svg>
-        <small>The big dream</small>
-        <h3>To build things that help people — and make my family proud.</h3>
-        <p>One day, I want my small experiments to grow into real products that make life easier for others. And I want the people who believed in me to smile and say: "He did it."</p>
-      </div>
-
-      <div class="grid-4" style="margin-top:22px">
-        <article class="card a-pink reveal">
-          <div class="icon-badge"><svg class="icon" viewBox="0 0 24 24"><path d="M12 21C7 16.5 3 13.3 3 9.3A4.8 4.8 0 0 1 12 6a4.8 4.8 0 0 1 9 3.3c0 4-4 7.2-9 11.7z"/></svg></div>
-          <h3>Family pride</h3>
-          <p>Success means nothing if the people I love aren't happy beside me.</p>
+      <div class="hobbies">
+        <article class="card hobby a-pink reveal">
+          <div class="icon-badge"><svg class="icon" viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></div>
+          <h3>Listening to music</h3>
+          <p>Every mood has a song.</p>
         </article>
-        <article class="card a-violet reveal">
-          <div class="icon-badge"><svg class="icon" viewBox="0 0 24 24"><path d="M5 15c-1.5 1.2-2 5-2 5s3.8-.5 5-2M14 4c3-2 7-2 7-2s0 4-2 7l-8 8H7v-4l7-9z"/><circle cx="15" cy="9" r="2"/></svg></div>
-          <h3>Create &amp; help</h3>
-          <p>Websites, bots and apps that solve real problems for real people.</p>
+        <article class="card hobby a-orange reveal">
+          <div class="icon-badge"><svg class="icon" viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V2H6.5A2.5 2.5 0 0 0 4 4.5v15z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg></div>
+          <h3>Reading books</h3>
+          <p>New worlds, page by page.</p>
         </article>
-        <article class="card a-teal reveal">
-          <div class="icon-badge"><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5 5-2z"/><circle cx="12" cy="12" r=".8" fill="currentColor"/></svg></div>
-          <h3>See the world</h3>
-          <p>Travel beyond my hometown, meet new people, collect new stories.</p>
+        <article class="card hobby a-indigo reveal">
+          <div class="icon-badge"><svg class="icon" viewBox="0 0 24 24"><path d="M8 6l-5 6 5 6M16 6l5 6-5 6"/></svg></div>
+          <h3>Coding</h3>
+          <p>Turning ideas into real things.</p>
         </article>
-        <article class="card a-orange reveal">
-          <div class="icon-badge"><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></div>
-          <h3>Peaceful success</h3>
-          <p>Not just rich or famous — a calm, honest, meaningful life.</p>
+        <article class="card hobby a-teal reveal">
+          <div class="icon-badge"><svg class="icon" viewBox="0 0 24 24"><path d="M6 9h12a4.5 4.5 0 0 1 4.4 5.4l-.7 2.6a3 3 0 0 1-5.3 1.2L14.6 16H9.4l-1.8 2.2a3 3 0 0 1-5.3-1.2l-.7-2.6A4.5 4.5 0 0 1 6 9z"/><path d="M7.5 12v3M6 13.5h3"/><circle cx="16" cy="12.5" r=".6" fill="currentColor"/><circle cx="18.2" cy="14.5" r=".6" fill="currentColor"/></svg></div>
+          <h3>Gaming</h3>
+          <p>How I relax and recharge.</p>
+        </article>
+        <article class="card hobby a-sky reveal">
+          <div class="icon-badge"><svg class="icon" viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></div>
+          <h3>Writing</h3>
+          <p>Thoughts deserve words.</p>
         </article>
       </div>
     </div>
   </section>
 
-  <!-- FUTURE -->
-  <section id="future">
+  <!-- ================= FAVORITES ================= -->
+  <section id="favorites">
     <div class="wrap">
       <div class="section-head reveal">
-        <span class="kicker"><svg class="icon" viewBox="0 0 24 24" style="color:var(--teal)"><path d="M5 19c6 0 14-6 14-14"/><path d="M13 5h6v6"/><circle cx="5" cy="19" r="2"/></svg>My future</span>
-        <h2>The road <span class="grad-text">I'm walking.</span></h2>
-        <p>No shortcuts. Just a direction, and the patience to keep moving.</p>
+        <span class="kicker">Favorites</span>
+        <h2>My favourite things</h2>
+        <p>The choices that say a lot about who I am.</p>
       </div>
-
-      <div class="timeline">
-        <article class="moment reveal">
-          <div class="moment-dot a-sky"><svg class="icon" viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V2H6.5A2.5 2.5 0 0 0 4 4.5v15z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg></div>
-          <small>Now</small>
-          <h3>Learn deeply</h3>
-          <p>Finish my studies strong while teaching myself how the digital world really works.</p>
-          <ul>
-            <li><svg class="icon" viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg>Study with full focus</li>
-            <li><svg class="icon" viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg>Keep creating small things</li>
-            <li><svg class="icon" viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg>Stay curious, stay humble</li>
-          </ul>
-        </article>
-        <article class="moment reveal">
-          <div class="moment-dot a-pink"><svg class="icon" viewBox="0 0 24 24"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3z"/><path d="M19 15l.9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9L19 15z"/></svg></div>
-          <small>Next</small>
-          <h3>Grow into a builder</h3>
-          <p>Turn hobbies into real ability — bigger ideas, better craft, people who trust my work.</p>
-          <ul>
-            <li><svg class="icon" viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg>Master my craft step by step</li>
-            <li><svg class="icon" viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg>Help others with what I know</li>
-            <li><svg class="icon" viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg>Earn my first real success</li>
-          </ul>
-        </article>
-        <article class="moment reveal">
-          <div class="moment-dot a-orange"><svg class="icon" viewBox="0 0 24 24"><path d="M8 21h8M12 17v4M7 4h10v6a5 5 0 0 1-10 0V4z"/><path d="M7 6H4a1 1 0 0 0-1 1c0 2.2 1.8 4 4 4M17 6h3a1 1 0 0 1 1 1c0 2.2-1.8 4-4 4"/></svg></div>
-          <small>Someday</small>
-          <h3>Give back</h3>
-          <p>Stand on my own feet, support my family, and open doors for students like me.</p>
-          <ul>
-            <li><svg class="icon" viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg>Make my family proud</li>
-            <li><svg class="icon" viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg>Build something of my own</li>
-            <li><svg class="icon" viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg>Inspire the next dreamer</li>
-          </ul>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- CHOICES -->
-  <section id="choices">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <span class="kicker"><svg class="icon" viewBox="0 0 24 24" style="color:var(--violet)"><path d="M12 21C7 16.5 3 13.3 3 9.3A4.8 4.8 0 0 1 12 6a4.8 4.8 0 0 1 9 3.3c0 4-4 7.2-9 11.7z"/></svg>My choices</span>
-        <h2>Things I <span class="grad-text">love.</span></h2>
-        <p>A person is also what he chooses to love. These are mine.</p>
-      </div>
-
-      <div class="choices">
-        <article class="card choice a-pink reveal">
+      <!-- EDIT: put your real favourites in the four cards below -->
+      <div class="favorites">
+        <article class="card favorite a-pink reveal">
           <div class="icon-badge"><svg class="icon" viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></div>
           <small>Favourite music</small>
-          <h3>Always on repeat</h3>
-          <p>The songs that keep me company while I study, think and dream a little.</p>
+          <h3>Your favourite song</h3>
+          <p>The track that is always on repeat in my playlist.</p>
           <svg class="icon ghost" viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
         </article>
-        <article class="card choice a-green reveal">
-          <div class="icon-badge"><svg class="icon" viewBox="0 0 24 24"><path d="M12 3l2.5 5.3 5.5.7-4 4 1 5.7-5-2.8-5 2.8 1-5.7-4-4 5.5-.7L12 3z"/></svg></div>
-          <small>Favourite player</small>
-          <h3>The one I cheer for</h3>
-          <p>Every fan has that one player whose every touch feels like magic.</p>
-          <svg class="icon ghost" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7l3 2.2-1.1 3.6h-3.8L9 9.2 12 7zM12 3v4M21 10l-6-.8M17.5 20l-3.6-7.2M6.5 20l3.6-7.2M3 10l6-.8"/></svg>
-        </article>
-        <article class="card choice a-sky reveal">
-          <div class="icon-badge"><svg class="icon" viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.6-3 8.4-7 10-4-1.6-7-5.4-7-10V6l7-3z"/><path d="M12 8v8M8.5 11h7"/></svg></div>
-          <small>Favourite team</small>
-          <h3>My team, always</h3>
-          <p>Win or lose, match day is match day. Loyalty isn't negotiable.</p>
-          <svg class="icon ghost" viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.6-3 8.4-7 10-4-1.6-7-5.4-7-10V6l7-3z"/></svg>
-        </article>
-        <article class="card choice a-violet reveal">
+        <article class="card favorite a-teal reveal">
           <div class="icon-badge"><svg class="icon" viewBox="0 0 24 24"><path d="M6 9h12a4.5 4.5 0 0 1 4.4 5.4l-.7 2.6a3 3 0 0 1-5.3 1.2L14.6 16H9.4l-1.8 2.2a3 3 0 0 1-5.3-1.2l-.7-2.6A4.5 4.5 0 0 1 6 9z"/><path d="M7.5 12v3M6 13.5h3"/><circle cx="16" cy="12.5" r=".6" fill="currentColor"/><circle cx="18.2" cy="14.5" r=".6" fill="currentColor"/></svg></div>
           <small>Favourite game</small>
-          <h3>How I recharge</h3>
-          <p>After study and thinking, a good game is my favourite way to relax.</p>
+          <h3>Your favourite game</h3>
+          <p>The game I can play for hours without getting bored.</p>
           <svg class="icon ghost" viewBox="0 0 24 24"><path d="M6 9h12a4.5 4.5 0 0 1 4.4 5.4l-.7 2.6a3 3 0 0 1-5.3 1.2L14.6 16H9.4l-1.8 2.2a3 3 0 0 1-5.3-1.2l-.7-2.6A4.5 4.5 0 0 1 6 9z"/></svg>
         </article>
+        <article class="card favorite a-green reveal">
+          <div class="icon-badge"><svg class="icon" viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.6-3 8.4-7 10-4-1.6-7-5.4-7-10V6l7-3z"/><path d="M12 8v8M8.5 11h7"/></svg></div>
+          <small>Favourite sports team</small>
+          <h3>Your favourite team</h3>
+          <p>Win or lose, this is the team I always support.</p>
+          <svg class="icon ghost" viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.6-3 8.4-7 10-4-1.6-7-5.4-7-10V6l7-3z"/></svg>
+        </article>
+        <article class="card favorite a-orange reveal">
+          <div class="icon-badge"><svg class="icon" viewBox="0 0 24 24"><path d="M12 3l2.5 5.3 5.5.7-4 4 1 5.7-5-2.8-5 2.8 1-5.7-4-4 5.5-.7L12 3z"/></svg></div>
+          <small>Favourite sports player</small>
+          <h3>Your favourite player</h3>
+          <p>The player whose game inspires me the most.</p>
+          <svg class="icon ghost" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7l3 2.2-1.1 3.6h-3.8L9 9.2 12 7zM12 3v4M21 10l-6-.8M17.5 20l-3.6-7.2M6.5 20l3.6-7.2M3 10l6-.8"/></svg>
+        </article>
       </div>
     </div>
   </section>
 
-  <!-- BELIEFS -->
-  <section id="beliefs">
+  <!-- ================= QUOTES ================= -->
+  <section id="quotes">
     <div class="wrap">
-      <div class="section-head center reveal">
-        <span class="kicker"><svg class="icon" viewBox="0 0 24 24" style="color:var(--orange)"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3z"/></svg>What I believe</span>
-        <h2>Values I <span class="grad-text">live by.</span></h2>
+      <div class="section-head reveal">
+        <span class="kicker">Quotes</span>
+        <h2>Words I live by</h2>
+        <p>Some lines I wrote, some lines that wrote me.</p>
       </div>
-      <div class="beliefs">
-        <article class="card belief a-teal reveal">
-          <div class="icon-badge"><svg class="icon" viewBox="0 0 24 24"><path d="M12 22c5-2 8-6.5 8-12V5l-8-3-8 3v5c0 5.5 3 10 8 12z"/><path d="M9 11.5l2 2 4-4.5"/></svg></div>
-          <h3>Honesty</h3>
-          <p>Be real, even when it's harder.</p>
+      <!-- EDIT: replace these with your own quotes -->
+      <div class="quotes">
+        <article class="card quote-card reveal">
+          <span class="quote-mark">&ldquo;</span>
+          <blockquote class="bn">স্বপ্ন দেখা সহজ, কিন্তু স্বপ্নের জন্য প্রতিদিন উঠে দাঁড়ানোই আসল কাজ।</blockquote>
+          <cite>— Mohammad Maruf</cite>
         </article>
-        <article class="card belief a-orange reveal">
-          <div class="icon-badge"><svg class="icon" viewBox="0 0 24 24"><path d="M12 3c1 4-4 6-4 10a4.5 4.5 0 0 0 9 0c0-2-1-3.5-2-5-.3 1.2-1 2-2 2.5C13.5 7.5 13 5 12 3z"/><path d="M12 21a6.5 6.5 0 0 1-6.5-6.5c0-1 .2-2 .7-3"/></svg></div>
-          <h3>Hard work</h3>
-          <p>Dreams need daily effort.</p>
+        <article class="card quote-card reveal">
+          <span class="quote-mark">&ldquo;</span>
+          <blockquote>Small steps every day beat big dreams with no action.</blockquote>
+          <cite>— Mohammad Maruf</cite>
         </article>
-        <article class="card belief a-sky reveal">
-          <div class="icon-badge"><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
-          <h3>Patience</h3>
-          <p>Good things take their time.</p>
+        <article class="card quote-card reveal">
+          <span class="quote-mark">&ldquo;</span>
+          <blockquote class="bn">অতীত ছেড়ে নিজেকে নিয়ে ভাবো, জীবন সুন্দর হবে।</blockquote>
+          <cite>— Mohammad Maruf</cite>
         </article>
-        <article class="card belief a-pink reveal">
-          <div class="icon-badge"><svg class="icon" viewBox="0 0 24 24"><path d="M12 21C7 16.5 3 13.3 3 9.3A4.8 4.8 0 0 1 12 6a4.8 4.8 0 0 1 9 3.3c0 4-4 7.2-9 11.7z"/></svg></div>
-          <h3>Gratitude</h3>
-          <p>Never forget who helped you.</p>
+        <article class="card quote-card reveal">
+          <span class="quote-mark">&ldquo;</span>
+          <blockquote>Be patient with your journey. Good things take their time, and so will you.</blockquote>
+          <cite>— Mohammad Maruf</cite>
         </article>
       </div>
-      <p class="motto reveal"><span class="mark">“</span>Small steps every day beat big dreams with no action.<span class="mark">”</span></p>
     </div>
   </section>
 
-  <!-- CONNECT -->
-  <section id="connect" class="contact">
+  <!-- ================= CONTACT ================= -->
+  <section id="contact" class="contact">
     <div class="wrap">
       <div class="contact-box reveal">
-        <svg class="icon ghost" style="width:150px;height:150px;left:-34px;top:-34px" viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
-        <svg class="icon ghost" style="width:170px;height:170px;right:-40px;bottom:-46px" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7l3 2.2-1.1 3.6h-3.8L9 9.2 12 7zM12 3v4M21 10l-6-.8M17.5 20l-3.6-7.2M6.5 20l3.6-7.2M3 10l6-.8"/></svg>
-        <h2>Let's be friends on this journey.</h2>
-        <p>Follow my present, cheer for my future, or just come talk about music, football and games.</p>
-        <div class="socials">
-          <a class="social" href="https://www.instagram.com/itzmaruf_7" target="_blank" rel="noopener">
-            <svg class="icon" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".8" fill="currentColor" stroke="none"/></svg>
-            Instagram</a>
-          <a class="social" href="https://www.facebook.com/profile.php?id=61596233324912" target="_blank" rel="noopener">
-            <svg class="icon" viewBox="0 0 24 24" style="fill:currentColor;stroke:none"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2.1-.1-2.1 0-3.6 1.3-3.6 3.7V11H8.3v3h2.4v7h2.8z"/></svg>
-            Facebook</a>
-          <a class="social" href="https://www.threads.net/@marufvaiya_1718" target="_blank" rel="noopener">
-            <svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M16 12v1.5a2.5 2.5 0 0 0 5 0V12a9 9 0 1 0-3.4 7"/></svg>
-            Threads</a>
-          <a class="social" href="mailto:yourmarufb@gmail.com">
-            <svg class="icon" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3.5 7l8.5 6 8.5-6"/></svg>
-            Email</a>
-        </div>
+        <h2>Let's talk on WhatsApp</h2>
+        <p>Have something to say, a question to ask, or just want to say hello? My WhatsApp is the fastest way to reach me.</p>
+        <!-- EDIT: replace 8801XXXXXXXXX with your WhatsApp number (country code + number, no + or spaces) -->
+        <a class="btn btn-whatsapp" href="https://wa.me/8801XXXXXXXXX" target="_blank" rel="noopener">
+          <svg class="icon" viewBox="0 0 24 24" style="fill:currentColor;stroke:none"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.3z"/></svg>
+          Chat on WhatsApp
+        </a>
       </div>
     </div>
   </section>
 </main>
 
 <footer>
-  <div class="wrap footer-row">
-    <span class="wordmark">Maruf<span>.</span></span>
-    <span>© <span id="year"></span> Maruf · Kurigram, Bangladesh · Present · Dream · Future</span>
-    <a class="to-top" href="#top">Back to top
-      <svg class="icon" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a>
+  <div class="wrap">
+    <div class="copyright">© <span class="grad">Mohammad Maruf</span> 2026</div>
+    <div class="footer-note">Made with care in Kurigram, Bangladesh</div>
   </div>
 </footer>
 
 <script>
+  /* ============================================================
+     EDIT YOUR NOTES HERE
+     Add, remove or change notes in the list below.
+     One note is shown per day — it changes automatically
+     every 24 hours, in order, then repeats from the start.
+     You can keep 100, 200 or as many notes as you like.
+     ============================================================ */
+  const NOTES = [
+    "🎧 Music on, world off",
+    "🎵 One song can fix a whole day",
+    "🎧 Playlist > everything",
+    "🎶 Lost in a melody again",
+    "🎵 Music understands me",
+    "🎧 Headphones = my happy place",
+    "🎶 Singing in my head all day",
+    "🎵 Good vibes only, on repeat",
+    "🎧 That one song, again and again",
+    "🎶 Music is my therapy",
+    "🎵 Volume up, worries down",
+    "🎧 Every day needs a soundtrack",
+    "📚 Learning something new today",
+    "✏️ Small progress is still progress",
+    "📖 Books open new worlds",
+    "🧠 Curious mind, always on",
+    "📚 Study now, shine later",
+    "✍️ Writing my thoughts down",
+    "📖 One page at a time",
+    "🎓 Student life, dreamer heart",
+    "📚 Knowledge is my superpower",
+    "🧠 Ask questions, find answers",
+    "✏️ Today I learn, tomorrow I lead",
+    "📖 Reading is travelling without moving",
+    "💻 Building something small today",
+    "🚀 Ideas loading…",
+    "💡 New idea just dropped",
+    "🛠️ Fixing bugs, fixing life",
+    "💻 Code, create, repeat",
+    "🤖 AI is my building partner",
+    "💡 Dream it, then build it",
+    "🚀 Small steps, big future",
+    "💻 Turning thoughts into things",
+    "🛠️ One more try, always",
+    "💡 Creativity never sleeps",
+    "🚀 Future builder in progress",
+    "⚽ Match day energy",
+    "🏆 Loyalty never changes",
+    "⚽ Football is pure emotion",
+    "🥅 Goal! That's the feeling",
+    "⚽ Win or lose, my team always",
+    "🏟️ Waiting for the next match",
+    "⚽ Ninety minutes of heartbeat",
+    "🏆 Champions mindset",
+    "⚽ The beautiful game",
+    "🥅 Play with heart",
+    "🏟️ Stadium dreams",
+    "⚽ Football > everything today",
+    "🎮 One more game, promise",
+    "🕹️ Level up in progress",
+    "🎮 Gaming mode: ON",
+    "🏆 Victory feels different",
+    "🎮 Relax, play, recharge",
+    "🕹️ New high score loading",
+    "🎮 Good game, good mood",
+    "🏆 Champion of my own world",
+    "🎮 Play hard, stay humble",
+    "🕹️ Respawn and try again",
+    "🎮 Controller in hand, stress gone",
+    "🏆 GG, well played",
+    "🌅 New day, new chance",
+    "💪 Patience + hard work",
+    "🌙 Dream big, sleep well",
+    "☀️ Grateful for today",
+    "🌱 Growing slowly, but growing",
+    "💭 Thoughts louder than words",
+    "🌈 After rain comes colour",
+    "⭐ Believe in your journey",
+    "🔥 Quiet hustle, loud results",
+    "🌿 Peace over everything",
+    "💪 I will make it, In Sha Allah",
+    "🌅 Sunrise means another try",
+    "🌙 Stars remind me to dream",
+    "☀️ Smile, it's a new day",
+    "🌱 Roots in Kurigram, dreams everywhere",
+    "💭 My story is still being written",
+    "⭐ Small town, big dreams",
+    "🔥 Focus. Patience. Success.",
+    "🌿 Simple life, happy heart",
+    "💪 Never give up, ever",
+    "🎧 গান শুনলেই মন ভালো",
+    "📚 পড়াশোনাই ভবিষ্যৎ",
+    "💭 স্বপ্ন দেখি, কাজও করি",
+    "🌙 রাত জেগে ভাবনা",
+    "⚽ খেলা মানেই উত্তেজনা",
+    "🎮 গেম খেললেই রিল্যাক্স",
+    "✍️ লিখতে ভালো লাগে",
+    "🌅 নতুন দিন, নতুন আশা",
+    "💪 চেষ্টা করলেই হবে",
+    "🎵 সুরের মাঝে হারিয়ে যাই",
+    "📖 বই আমার বন্ধু",
+    "🚀 একদিন ঠিক পারবো",
+    "☕ Slow morning, clear mind",
+    "🌤️ Just a peaceful day",
+    "🍃 Fresh air, fresh thoughts",
+    "😌 Calm mind, happy soul",
+    "🌇 Evening vibes",
+    "☕ Tea and thoughts",
+    "🌤️ Today feels good",
+    "🍃 Nature heals everything",
+    "😌 No rush, just life",
+    "🌇 Golden hour mood",
+    "☕ One cup, many dreams",
+    "🌤️ Breathing in positivity",
+    "🎧 Night playlist hits different",
+    "📚 Exam mode activated",
+    "💻 Debugging my dreams",
+    "⚽ Derby day feelings",
+    "🎮 Squad up, let's go",
+    "🌅 Fajr to future, step by step",
+    "💭 Silent dreams, loud actions",
+    "⭐ My time will come",
+    "🎵 Old songs, golden memories",
+    "✍️ Diary of a dreamer",
+    "🏆 Hard work beats talent",
+    "🌙 Moonlight and melodies",
+    "🚀 Building my own path",
+    "☀️ Alhamdulillah for everything",
+    "🎮 Weekend = game time",
+    "💪 Discipline over motivation"
+  ];
+
+  // Pick today's note (changes every 24 hours)
+  const dayIndex = Math.floor(Date.now() / 86400000);
+  const noteIndex = ((dayIndex % NOTES.length) + NOTES.length) % NOTES.length;
+  document.getElementById('dailyNote').textContent = NOTES[noteIndex];
+  document.getElementById('noteCount').textContent =
+    'Note ' + (noteIndex + 1) + ' of ' + NOTES.length + ' · a new one tomorrow';
+
+  // Reveal on scroll
   const io = new IntersectionObserver(entries => {
     entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); } });
   }, { threshold: 0.1 });
   document.querySelectorAll('.reveal').forEach(el => io.observe(el));
-  document.getElementById('year').textContent = new Date().getFullYear();
 </script>
 </body>
 </html>
