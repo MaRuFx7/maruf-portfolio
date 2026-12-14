@@ -3,207 +3,166 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Maruf — Websites, Bots & Apps</title>
-<meta name="description" content="Maruf is a student builder from Kurigram, Bangladesh creating clean websites, helpful bots and small apps with AI-assisted development.">
-<meta name="theme-color" content="#f6f6f4">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='38' fill='%23111'/%3E%3Ccircle cx='50' cy='50' r='14' fill='%23f6f6f4'/%3E%3C/svg%3E">
+<title>Maruf — My Present, My Dream, My Future</title>
+<meta name="description" content="The personal corner of Maruf — a student from Kurigram, Bangladesh. His present life, his dreams, his future plans and the choices he loves: music, football and games.">
+<meta name="theme-color" content="#14102e">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%238b5cf6'/%3E%3Cstop offset='.55' stop-color='%23ec4899'/%3E%3Cstop offset='1' stop-color='%23f59e0b'/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle cx='50' cy='50' r='40' fill='url(%23g)'/%3E%3Ccircle cx='50' cy='50' r='15' fill='%2314102e'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet">
 <style>
-  /* One fixed colour scheme: warm off-white, ink black, soft greys. */
+  /* Colour-graded palette: deep violet night, sunset pink/orange, teal & sky accents */
   :root{
-    --bg:#f6f6f4;
-    --surface:#ffffff;
-    --surface-2:#eeeeeb;
-    --ink:#111113;
-    --ink-2:#2b2b2e;
-    --muted:#62626a;
-    --faint:#9a9aa2;
-    --line:#e2e2de;
-    --radius:20px;
-    --shadow:0 24px 60px rgba(17,17,19,.08);
-    --shadow-sm:0 10px 30px rgba(17,17,19,.06);
+    --bg:#14102e;
+    --bg-2:#1b1540;
+    --card:rgba(255,255,255,.055);
+    --card-line:rgba(255,255,255,.12);
+    --ink:#f7f5ff;
+    --muted:#b9b3d9;
+    --faint:#8f88b8;
+    --violet:#8b5cf6;
+    --pink:#ec4899;
+    --orange:#f59e0b;
+    --teal:#2dd4bf;
+    --sky:#38bdf8;
+    --green:#4ade80;
+    --radius:24px;
+    --grad:linear-gradient(92deg,var(--violet),var(--pink) 52%,var(--orange));
   }
   *{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
   html{scroll-behavior:smooth}
   body{font-family:'Inter',system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;font-size:16.5px;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-  ::selection{background:var(--ink);color:#fff}
+  ::selection{background:var(--pink);color:#fff}
   a{color:inherit;text-decoration:none}
-  a:focus-visible,button:focus-visible{outline:2px solid var(--ink);outline-offset:3px;border-radius:6px}
-  .wrap{width:min(1140px,92%);margin-inline:auto}
+  a:focus-visible{outline:2px solid var(--sky);outline-offset:3px;border-radius:6px}
+  .wrap{width:min(1140px,92%);margin-inline:auto;position:relative;z-index:1}
   h1,h2,h3{font-family:'Sora','Inter',sans-serif;line-height:1.12;letter-spacing:-.025em;font-weight:700}
   svg.icon{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+  .grad-text{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+
+  /* Aurora background glows */
+  .aurora{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+  .aurora i{position:absolute;border-radius:50%;filter:blur(110px);opacity:.5;display:block}
+  .aurora i:nth-child(1){width:560px;height:560px;background:#5b21b6;top:-220px;left:-160px}
+  .aurora i:nth-child(2){width:480px;height:480px;background:#9d174d;top:8%;right:-200px;opacity:.42}
+  .aurora i:nth-child(3){width:520px;height:520px;background:#0f766e;bottom:-260px;left:22%;opacity:.34}
+  .aurora i:nth-child(4){width:380px;height:380px;background:#b45309;bottom:16%;right:-120px;opacity:.3}
 
   /* ---------- Navigation ---------- */
-  header{position:sticky;top:0;z-index:50;background:rgba(246,246,244,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+  header{position:sticky;top:0;z-index:50;background:rgba(20,16,46,.78);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid var(--card-line)}
   .nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:18px 0}
-  .wordmark{font-family:'Sora';font-weight:800;font-size:1.3rem;letter-spacing:-.03em}
-  .wordmark span{color:var(--faint)}
+  .wordmark{font-family:'Sora';font-weight:800;font-size:1.32rem;letter-spacing:-.03em}
+  .wordmark span{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
   .nav-links{display:flex;gap:30px;font-size:.94rem;font-weight:500;color:var(--muted)}
-  .nav-links a{position:relative;padding:2px 0}
-  .nav-links a::after{content:"";position:absolute;left:0;bottom:-2px;width:0;height:2px;background:var(--ink);transition:width .25s}
-  .nav-links a:hover{color:var(--ink)}
-  .nav-links a:hover::after{width:100%}
-  .btn{display:inline-flex;align-items:center;gap:9px;padding:13px 26px;border-radius:999px;font-weight:600;font-size:.96rem;border:1px solid var(--ink);transition:transform .2s,background .2s,color .2s,border-color .2s;cursor:pointer;white-space:nowrap}
+  .nav-links a:hover{color:#fff}
+  .btn{display:inline-flex;align-items:center;gap:9px;padding:13px 26px;border-radius:999px;font-weight:600;font-size:.96rem;border:1px solid transparent;transition:transform .2s,box-shadow .2s;cursor:pointer;white-space:nowrap}
   .btn svg{width:17px;height:17px}
   .btn:hover{transform:translateY(-2px)}
-  .btn-solid{background:var(--ink);color:#fff}
-  .btn-solid:hover{background:var(--ink-2)}
-  .btn-ghost{background:transparent;color:var(--ink);border-color:var(--line)}
-  .btn-ghost:hover{border-color:var(--ink)}
+  .btn-grad{background:var(--grad);color:#fff;box-shadow:0 14px 34px rgba(236,72,153,.35)}
+  .btn-ghost{background:rgba(255,255,255,.05);color:var(--ink);border-color:var(--card-line)}
+  .btn-ghost:hover{border-color:rgba(255,255,255,.4)}
   .btn-nav{padding:10px 20px}
 
   /* ---------- Hero ---------- */
-  .hero{padding:88px 0 72px;position:relative}
-  .hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:72px 72px;opacity:.35;mask-image:radial-gradient(ellipse 75% 65% at 50% 0%,#000 30%,transparent 75%);-webkit-mask-image:radial-gradient(ellipse 75% 65% at 50% 0%,#000 30%,transparent 75%);pointer-events:none}
-  .hero .wrap{position:relative}
-  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
-  .availability{display:inline-flex;align-items:center;gap:9px;font-size:.85rem;font-weight:600;color:var(--ink-2);background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:8px 16px;box-shadow:var(--shadow-sm)}
-  .availability .dot{width:8px;height:8px;border-radius:50%;background:var(--ink);animation:pulse 2.2s infinite}
-  @keyframes pulse{0%,100%{opacity:1}50%{opacity:.2}}
-  .hero h1{font-size:clamp(2.7rem,6.4vw,4.6rem);font-weight:800;margin:26px 0 22px}
-  .hero h1 .soft{color:var(--faint)}
-  .hero .lead{font-size:1.14rem;color:var(--muted);max-width:33rem}
-  .hero .lead b{color:var(--ink);font-weight:600}
-  .hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}
-  .hero-note{margin-top:26px;color:var(--faint);font-size:.92rem;font-weight:500;display:flex;align-items:center;gap:8px}
-  .hero-note svg{width:16px;height:16px}
+  .hero{padding:92px 0 76px;text-align:center;position:relative}
+  .hero-badge{display:inline-flex;align-items:center;gap:9px;font-size:.86rem;font-weight:600;color:var(--muted);background:var(--card);border:1px solid var(--card-line);border-radius:999px;padding:8px 18px}
+  .hero-badge svg{width:16px;height:16px;color:var(--orange)}
+  .hero h1{font-size:clamp(2.9rem,7.4vw,5.2rem);font-weight:800;margin:28px auto 22px;max-width:52rem}
+  .hero .lead{font-size:1.16rem;color:var(--muted);max-width:38rem;margin-inline:auto}
+  .hero .lead b{color:#fff;font-weight:600}
+  .hero-cta{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-top:36px}
+  .hero-chips{display:flex;gap:11px;flex-wrap:wrap;justify-content:center;margin-top:48px}
+  .chip{display:inline-flex;align-items:center;gap:9px;font-weight:600;font-size:.92rem;background:var(--card);border:1px solid var(--card-line);border-radius:999px;padding:10px 19px;transition:transform .2s}
+  .chip:hover{transform:translateY(-3px) rotate(-1deg)}
+  .chip svg{width:18px;height:18px}
+  .chip.c-violet svg{color:var(--violet)} .chip.c-pink svg{color:var(--pink)}
+  .chip.c-orange svg{color:var(--orange)} .chip.c-teal svg{color:var(--teal)}
+  .chip.c-sky svg{color:var(--sky)} .chip.c-green svg{color:var(--green)}
 
-  /* Abstract hero panel (no photo, by design) */
-  .panel{background:var(--ink);color:#f4f4f2;border-radius:26px;padding:30px;box-shadow:var(--shadow);position:relative;overflow:hidden}
-  .panel::after{content:"";position:absolute;width:340px;height:340px;border:1px solid rgba(255,255,255,.14);border-radius:50%;right:-140px;top:-140px}
-  .panel::before{content:"";position:absolute;width:220px;height:220px;border:1px solid rgba(255,255,255,.1);border-radius:50%;right:-70px;top:-70px}
-  .panel-head{display:flex;justify-content:space-between;align-items:center;position:relative;z-index:1;margin-bottom:26px}
-  .panel-head small{letter-spacing:.14em;text-transform:uppercase;font-size:.72rem;font-weight:700;color:#a9a9b0}
-  .panel-dots{display:flex;gap:6px}
-  .panel-dots i{width:9px;height:9px;border-radius:50%;background:#3a3a3e;display:block}
-  .panel-dots i:first-child{background:#f4f4f2}
-  .panel h2{font-size:1.55rem;position:relative;z-index:1;margin-bottom:8px}
-  .panel>p{color:#b9b9c0;font-size:.97rem;position:relative;z-index:1;max-width:20rem}
-  .panel-list{margin-top:26px;position:relative;z-index:1;display:grid;gap:0}
-  .panel-list div{display:flex;align-items:center;gap:13px;padding:14px 0;border-top:1px solid rgba(255,255,255,.12);font-weight:500;font-size:.97rem}
-  .panel-list svg{width:20px;height:20px;color:#d8d8dc}
-  .panel-list span{margin-left:auto;color:#8e8e96;font-size:.85rem;font-weight:500}
-
-  /* ---------- Stats strip ---------- */
-  .stats{border-block:1px solid var(--line);background:var(--surface)}
-  .stats-grid{display:grid;grid-template-columns:repeat(4,1fr)}
-  .stat{padding:30px 26px;border-left:1px solid var(--line)}
-  .stat:first-child{border-left:none;padding-left:0}
-  .stat b{font-family:'Sora';font-size:1.9rem;font-weight:800;letter-spacing:-.03em;display:block;line-height:1.1}
-  .stat span{color:var(--muted);font-size:.92rem;font-weight:500}
+  /* Floating symbols */
+  .float-sym{position:absolute;color:rgba(255,255,255,.16);animation:floaty 7s ease-in-out infinite;pointer-events:none}
+  .float-sym svg{width:100%;height:100%}
+  @keyframes floaty{0%,100%{transform:translateY(0) rotate(-4deg)}50%{transform:translateY(-16px) rotate(5deg)}}
 
   /* ---------- Sections ---------- */
-  section{padding:92px 0 0}
-  .section-head{max-width:40rem;margin-bottom:44px}
+  section{padding:88px 0 0;position:relative}
+  .section-head{max-width:42rem;margin-bottom:44px}
+  .section-head.center{margin-inline:auto;text-align:center}
   .kicker{display:inline-flex;align-items:center;gap:10px;font-size:.8rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:16px}
-  .kicker::before{content:"";width:26px;height:2px;background:var(--ink)}
-  .section-head h2{font-size:clamp(2rem,4.6vw,2.9rem);font-weight:800}
-  .section-head p{color:var(--muted);margin-top:14px;font-size:1.04rem}
+  .kicker svg{width:17px;height:17px}
+  .section-head h2{font-size:clamp(2rem,4.8vw,3rem);font-weight:800}
+  .section-head p{color:var(--muted);margin-top:14px;font-size:1.05rem}
 
-  /* ---------- Work ---------- */
-  .work-list{display:grid;gap:22px}
-  .work{display:grid;grid-template-columns:.92fr 1.08fr;background:var(--surface);border:1px solid var(--line);border-radius:26px;overflow:hidden;transition:transform .25s,box-shadow .25s}
-  .work:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
-  .work-visual{background:var(--surface-2);min-height:280px;display:grid;place-items:center;position:relative;overflow:hidden;padding:36px}
-  .work-visual::before{content:"";position:absolute;inset:0;background-image:radial-gradient(var(--faint) 1.2px,transparent 1.2px);background-size:22px 22px;opacity:.35}
-  .mock{position:relative;background:var(--surface);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow-sm);width:min(320px,100%);padding:20px}
-  .mock-bar{display:flex;gap:6px;margin-bottom:16px}
-  .mock-bar i{width:9px;height:9px;border-radius:50%;background:var(--surface-2);border:1px solid var(--line);display:block}
-  .mock-line{height:10px;border-radius:6px;background:var(--surface-2);margin-bottom:10px}
-  .mock-line.dark{background:var(--ink);width:55%;height:14px}
-  .mock-line.w80{width:80%}.mock-line.w60{width:60%}.mock-line.w40{width:40%}
-  .mock-row{display:flex;gap:10px;margin-top:16px}
-  .mock-chip{flex:1;border:1px solid var(--line);border-radius:12px;padding:12px;display:grid;place-items:center;color:var(--ink-2)}
-  .mock-chip svg{width:24px;height:24px}
-  .mock-qr{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;width:130px;margin:4px auto 14px}
-  .mock-qr i{aspect-ratio:1;border-radius:4px;background:var(--surface-2);display:block}
-  .mock-qr i.on{background:var(--ink)}
-  .chat{display:grid;gap:10px}
-  .bubble{max-width:82%;padding:10px 14px;border-radius:16px;font-size:.88rem;line-height:1.45}
-  .bubble.them{background:var(--surface-2);border-bottom-left-radius:5px}
-  .bubble.me{background:var(--ink);color:#fff;margin-left:auto;border-bottom-right-radius:5px}
-  .work-body{padding:38px 40px;display:flex;flex-direction:column}
-  .work-meta{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:16px}
-  .badge{font-size:.76rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:5px 12px}
-  .work-body h3{font-size:1.55rem;margin-bottom:12px}
-  .work-body p{color:var(--muted)}
-  .work-points{list-style:none;margin-top:20px;display:grid;gap:10px}
-  .work-points li{display:flex;gap:11px;align-items:flex-start;font-size:.96rem;color:var(--ink-2)}
-  .work-points svg{width:18px;height:18px;margin-top:3px}
-  .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:26px}
-  .tag{font-size:.83rem;font-weight:600;background:var(--surface-2);border-radius:999px;padding:6px 13px;color:var(--ink-2)}
-
-  /* ---------- Services / Skills ---------- */
-  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-  .card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:32px;transition:transform .25s,box-shadow .25s}
-  .card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
-  .card .num{font-family:'Sora';font-weight:800;color:var(--faint);font-size:.95rem;letter-spacing:.1em}
-  .icon-badge{width:54px;height:54px;border-radius:16px;background:var(--ink);color:#fff;display:grid;place-items:center;margin:20px 0}
-  .icon-badge svg{width:26px;height:26px}
+  .grid-2{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+  .grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+  .card{background:var(--card);border:1px solid var(--card-line);border-radius:var(--radius);padding:32px;backdrop-filter:blur(8px);transition:transform .25s,border-color .25s;position:relative;overflow:hidden}
+  .card:hover{transform:translateY(-5px);border-color:rgba(255,255,255,.28)}
+  .card::before{content:"";position:absolute;inset:0 0 auto 0;height:4px;background:var(--accent,var(--grad))}
   .card h3{font-size:1.28rem;margin-bottom:10px}
   .card p{color:var(--muted);font-size:.98rem}
-  .card ul{list-style:none;margin-top:18px;display:grid;gap:9px;font-size:.95rem;color:var(--ink-2);font-weight:500}
-  .card ul li{display:flex;gap:10px;align-items:center}
-  .card ul svg{width:16px;height:16px;color:var(--muted)}
+  .icon-badge{width:56px;height:56px;border-radius:18px;display:grid;place-items:center;margin-bottom:20px;color:#fff;background:var(--accent,var(--grad));box-shadow:0 14px 30px rgba(0,0,0,.35)}
+  .icon-badge svg{width:27px;height:27px}
+  .a-violet{--accent:linear-gradient(135deg,#8b5cf6,#6366f1)}
+  .a-pink{--accent:linear-gradient(135deg,#ec4899,#f43f5e)}
+  .a-orange{--accent:linear-gradient(135deg,#f59e0b,#f97316)}
+  .a-teal{--accent:linear-gradient(135deg,#2dd4bf,#0ea5e9)}
+  .a-sky{--accent:linear-gradient(135deg,#38bdf8,#818cf8)}
+  .a-green{--accent:linear-gradient(135deg,#4ade80,#14b8a6)}
 
-  .skills-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-  .skill-group{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:30px}
-  .skill-group h3{font-size:1.05rem;display:flex;align-items:center;gap:11px;margin-bottom:20px}
-  .skill-group h3 svg{width:20px;height:20px;color:var(--muted)}
-  .skill-list{display:flex;flex-wrap:wrap;gap:9px}
-  .skill{font-weight:600;font-size:.92rem;border:1px solid var(--line);border-radius:999px;padding:8px 16px;transition:background .2s,color .2s}
-  .skill:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+  /* Present */
+  .present-lead{font-size:1.22rem;line-height:1.75;color:var(--muted);max-width:46rem}
+  .present-lead b{color:#fff;font-weight:600}
+  .present-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:40px}
 
-  /* ---------- About / Process ---------- */
-  .about-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:22px}
-  .about-main{background:var(--ink);color:#f4f4f2;border-radius:26px;padding:44px}
-  .about-main h3{font-size:1.8rem;margin-bottom:18px}
-  .about-main p{color:#c4c4cb}
-  .about-main p+p{margin-top:16px}
-  .about-main p b{color:#fff;font-weight:600}
-  .facts{background:var(--surface);border:1px solid var(--line);border-radius:26px;padding:36px}
-  .facts h3{font-size:1.15rem;margin-bottom:8px}
-  .fact{display:flex;justify-content:space-between;gap:18px;padding:15px 0;border-bottom:1px solid var(--line);font-size:.97rem}
-  .fact:last-child{border-bottom:none}
-  .fact span{color:var(--muted)}
-  .fact b{font-weight:600;text-align:right}
-  .process{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:22px}
-  .step{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:28px}
-  .step b{font-family:'Sora';font-size:2rem;font-weight:800;color:var(--surface-2);-webkit-text-stroke:1.5px var(--faint);display:block;line-height:1;margin-bottom:16px}
-  .step h3{font-size:1.08rem;margin-bottom:8px}
-  .step p{color:var(--muted);font-size:.94rem}
+  /* Dream banner */
+  .dream-banner{border-radius:30px;padding:58px 52px;background:linear-gradient(120deg,#4c1d95,#9d174d 55%,#b45309);position:relative;overflow:hidden;box-shadow:0 30px 70px rgba(157,23,77,.35)}
+  .dream-banner .ghost{position:absolute;right:-30px;top:-40px;width:280px;height:280px;color:rgba(255,255,255,.14);stroke-width:1}
+  .dream-banner small{letter-spacing:.16em;text-transform:uppercase;font-size:.78rem;font-weight:700;color:#fbcfe8}
+  .dream-banner h3{font-size:clamp(1.7rem,4vw,2.5rem);font-weight:800;max-width:38rem;margin:16px 0 14px;position:relative;z-index:1}
+  .dream-banner p{color:#f5d0fe;max-width:36rem;position:relative;z-index:1}
 
-  /* ---------- Interests ---------- */
-  .interests{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-  .interest{position:relative;overflow:hidden;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:32px;min-height:205px;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s}
-  .interest:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
-  .interest .ghost{position:absolute;right:-16px;bottom:-20px;width:128px;height:128px;color:var(--surface-2);stroke-width:1.1}
-  .interest small{font-size:.76rem;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:var(--muted)}
-  .interest h3{font-size:1.45rem;margin:12px 0 8px;position:relative;z-index:1}
-  .interest p{color:var(--muted);font-size:.96rem;position:relative;z-index:1;max-width:17rem}
+  /* Future timeline */
+  .timeline{position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .timeline::before{content:"";position:absolute;top:27px;left:6%;right:6%;height:3px;border-radius:3px;background:var(--grad);opacity:.55}
+  .moment{position:relative;padding-top:0}
+  .moment-dot{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;color:#fff;background:var(--accent,var(--grad));margin-bottom:22px;position:relative;z-index:1;box-shadow:0 14px 30px rgba(0,0,0,.4);border:4px solid var(--bg)}
+  .moment-dot svg{width:25px;height:25px}
+  .moment small{font-size:.78rem;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:var(--faint)}
+  .moment h3{font-size:1.3rem;margin:9px 0 10px}
+  .moment p{color:var(--muted);font-size:.98rem}
+  .moment ul{list-style:none;margin-top:16px;display:grid;gap:9px;font-size:.95rem;color:var(--ink);font-weight:500}
+  .moment ul li{display:flex;gap:10px;align-items:flex-start}
+  .moment ul svg{width:17px;height:17px;margin-top:3px;color:var(--teal)}
 
-  /* ---------- Contact ---------- */
+  /* Choices */
+  .choices{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+  .choice{min-height:250px;display:flex;flex-direction:column}
+  .choice .ghost{position:absolute;right:-14px;bottom:-18px;width:124px;height:124px;color:rgba(255,255,255,.07);stroke-width:1.1}
+  .choice small{font-size:.76rem;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:var(--faint)}
+  .choice h3{font-size:1.42rem;margin:12px 0 9px;position:relative;z-index:1}
+  .choice p{position:relative;z-index:1}
+
+  /* Beliefs */
+  .beliefs{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+  .belief{text-align:center;padding:34px 24px}
+  .belief .icon-badge{margin-inline:auto}
+  .belief h3{font-size:1.12rem}
+  .motto{margin-top:44px;text-align:center;font-family:'Sora';font-size:clamp(1.35rem,3.4vw,2rem);font-weight:700;line-height:1.4;max-width:44rem;margin-inline:auto}
+  .motto .mark{color:var(--pink)}
+
+  /* Connect */
   .contact{padding-bottom:92px}
-  .contact-box{background:var(--ink);color:#f4f4f2;border-radius:30px;padding:64px 56px;position:relative;overflow:hidden}
-  .contact-box::after{content:"";position:absolute;width:460px;height:460px;border:1px solid rgba(255,255,255,.12);border-radius:50%;right:-180px;bottom:-260px}
-  .contact-box::before{content:"";position:absolute;width:300px;height:300px;border:1px solid rgba(255,255,255,.09);border-radius:50%;right:-80px;bottom:-160px}
-  .contact-box .kicker{color:#a9a9b0}
-  .contact-box .kicker::before{background:#f4f4f2}
-  .contact-box h2{font-size:clamp(2.1rem,5vw,3.4rem);font-weight:800;max-width:36rem;position:relative;z-index:1}
-  .contact-box>p{color:#b9b9c0;margin:18px 0 34px;max-width:32rem;position:relative;z-index:1}
-  .contact-actions{display:flex;gap:12px;flex-wrap:wrap;position:relative;z-index:1}
-  .btn-light{background:#fff;color:var(--ink);border-color:#fff}
-  .btn-outline-light{background:transparent;color:#fff;border-color:rgba(255,255,255,.35)}
-  .btn-outline-light:hover{border-color:#fff}
-  .socials{display:flex;gap:12px;flex-wrap:wrap;margin-top:38px;position:relative;z-index:1}
-  .social{display:inline-flex;align-items:center;gap:10px;border:1px solid rgba(255,255,255,.2);border-radius:999px;padding:11px 20px;font-weight:600;font-size:.94rem;transition:background .2s,color .2s,transform .2s}
-  .social svg{width:19px;height:19px}
-  .social:hover{background:#fff;color:var(--ink);transform:translateY(-2px)}
-  footer{border-top:1px solid var(--line);padding:34px 0 40px;color:var(--muted);font-size:.93rem}
-  .footer-row{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
-  .footer-row .wordmark{color:var(--ink);font-size:1.1rem}
+  .contact-box{border-radius:30px;padding:64px 56px;text-align:center;background:linear-gradient(130deg,#312e81,#701a75 55%,#9a3412);position:relative;overflow:hidden;box-shadow:0 30px 70px rgba(112,26,117,.4)}
+  .contact-box .ghost{position:absolute;color:rgba(255,255,255,.12);stroke-width:1}
+  .contact-box h2{font-size:clamp(2.1rem,5vw,3.3rem);font-weight:800;max-width:38rem;margin-inline:auto;position:relative;z-index:1}
+  .contact-box>p{color:#e9d5ff;margin:18px auto 36px;max-width:32rem;position:relative;z-index:1}
+  .socials{display:flex;gap:13px;flex-wrap:wrap;justify-content:center;position:relative;z-index:1}
+  .social{display:inline-flex;align-items:center;gap:10px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:13px 24px;font-weight:600;font-size:.96rem;transition:transform .2s,background .2s,color .2s}
+  .social svg{width:20px;height:20px}
+  .social:hover{background:#fff;color:#312e81;transform:translateY(-3px)}
+  footer{border-top:1px solid var(--card-line);padding:34px 0 42px;color:var(--muted);font-size:.93rem;position:relative;z-index:1}
+  .footer-row{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
+  .footer-row .wordmark{color:var(--ink);font-size:1.12rem}
   .to-top{display:inline-flex;align-items:center;gap:7px;font-weight:600;color:var(--ink)}
   .to-top svg{width:16px;height:16px}
 
@@ -215,40 +174,35 @@
     html{scroll-behavior:auto}
   }
   @media (max-width:960px){
-    .hero-grid,.about-grid{grid-template-columns:1fr}
-    .work{grid-template-columns:1fr}
-    .grid-3,.skills-grid,.interests{grid-template-columns:1fr 1fr}
-    .process{grid-template-columns:1fr 1fr}
-    .stats-grid{grid-template-columns:1fr 1fr}
-    .stat{border-left:none;padding-left:0}
+    .grid-4,.present-grid,.choices,.beliefs{grid-template-columns:1fr 1fr}
+    .timeline{grid-template-columns:1fr}
+    .timeline::before{display:none}
     .nav-links{display:none}
-    .panel{max-width:520px}
+    .float-sym{display:none}
   }
   @media (max-width:600px){
     section{padding-top:64px}
-    .hero{padding:52px 0 52px}
-    .grid-3,.skills-grid,.interests,.process{grid-template-columns:1fr}
-    .work-body{padding:30px 26px}
-    .about-main,.facts{padding:32px 26px}
-    .contact-box{padding:44px 26px}
+    .hero{padding:56px 0 56px}
+    .grid-2,.grid-4,.present-grid,.choices,.beliefs{grid-template-columns:1fr}
+    .dream-banner,.contact-box{padding:42px 26px}
     .btn-nav{display:none}
-    .stat b{font-size:1.6rem}
   }
 </style>
 </head>
 <body>
+<div class="aurora" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
 
 <header>
   <div class="wrap nav">
     <a class="wordmark" href="#top">Maruf<span>.</span></a>
     <nav class="nav-links" aria-label="Main">
-      <a href="#work">Work</a>
-      <a href="#services">Services</a>
-      <a href="#about">About</a>
-      <a href="#skills">Skills</a>
-      <a href="#interests">Interests</a>
+      <a href="#present">Present</a>
+      <a href="#dream">Dream</a>
+      <a href="#future">Future</a>
+      <a href="#choices">My Choices</a>
+      <a href="#beliefs">Beliefs</a>
     </nav>
-    <a class="btn btn-solid btn-nav" href="#contact">Let's talk
+    <a class="btn btn-grad btn-nav" href="#connect">Say hello
       <svg class="icon" viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
   </div>
 </header>
@@ -257,303 +211,238 @@
 
   <!-- HERO -->
   <div class="hero">
-    <div class="wrap hero-grid">
-      <div>
-        <span class="availability"><span class="dot"></span>Open to small projects &amp; collaborations</span>
-        <h1>I build websites, bots &amp; apps that feel <span class="soft">simple.</span></h1>
-        <p class="lead">I'm <b>Maruf</b>, a student builder from Kurigram, Bangladesh. I turn small ideas into clean, working digital products — using modern tools and AI-assisted development to learn fast and ship real things.</p>
-        <div class="hero-cta">
-          <a class="btn btn-solid" href="#work">View selected work
-            <svg class="icon" viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
-          <a class="btn btn-ghost" href="#contact">Get in touch</a>
-        </div>
-        <p class="hero-note">
-          <svg class="icon" viewBox="0 0 24 24"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
-          Based in Kurigram, Bangladesh · Working remotely
-        </p>
-      </div>
+    <span class="float-sym" style="width:54px;height:54px;left:7%;top:16%"><svg class="icon" viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></span>
+    <span class="float-sym" style="width:62px;height:62px;right:8%;top:12%;animation-delay:1.2s"><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7l3 2.2-1.1 3.6h-3.8L9 9.2 12 7zM12 3v4M21 10l-6-.8M17.5 20l-3.6-7.2M6.5 20l3.6-7.2M3 10l6-.8"/></svg></span>
+    <span class="float-sym" style="width:44px;height:44px;left:13%;bottom:14%;animation-delay:2s"><svg class="icon" viewBox="0 0 24 24"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3z"/><path d="M19 15l.9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9L19 15z"/></svg></span>
+    <span class="float-sym" style="width:50px;height:50px;right:13%;bottom:18%;animation-delay:.6s"><svg class="icon" viewBox="0 0 24 24"><path d="M20 13.5A8.5 8.5 0 1 1 10.5 4a7 7 0 0 0 9.5 9.5z"/><path d="M17 4l.6 1.6L19.2 6.2l-1.6.6L17 8.4l-.6-1.6-1.6-.6 1.6-.6L17 4z"/></svg></span>
 
-      <aside class="panel reveal" aria-label="What Maruf builds">
-        <div class="panel-head">
-          <small>What I build</small>
-          <span class="panel-dots"><i></i><i></i><i></i></span>
-        </div>
-        <h2>Small products,<br>built properly.</h2>
-        <p>Every project starts with one clear problem — and ends as something people can actually use.</p>
-        <div class="panel-list">
-          <div>
-            <svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.7 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3z"/></svg>
-            Websites <span>design + build</span>
-          </div>
-          <div>
-            <svg class="icon" viewBox="0 0 24 24"><rect x="4" y="8" width="16" height="12" rx="3"/><path d="M12 8V4M8 4h8"/><circle cx="9" cy="14" r="1" fill="currentColor"/><circle cx="15" cy="14" r="1" fill="currentColor"/><path d="M9.5 17.5h5"/></svg>
-            Bots &amp; automation <span>helpers that save time</span>
-          </div>
-          <div>
-            <svg class="icon" viewBox="0 0 24 24"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg>
-            Apps &amp; utilities <span>one job, done well</span>
-          </div>
-        </div>
-      </aside>
+    <div class="wrap">
+      <span class="hero-badge">
+        <svg class="icon" viewBox="0 0 24 24"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
+        Kurigram, Bangladesh · Student · Dreamer
+      </span>
+      <h1>Hello, I'm <span class="grad-text">Maruf.</span><br>This is my story.</h1>
+      <p class="lead">Not a company. Not a brand. Just <b>a student with big dreams</b>, living his present honestly, and building his future one small day at a time.</p>
+      <div class="hero-cta">
+        <a class="btn btn-grad" href="#present">My present
+          <svg class="icon" viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
+        <a class="btn btn-ghost" href="#dream">My dream</a>
+      </div>
+      <div class="hero-chips">
+        <span class="chip c-pink"><svg class="icon" viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>Music lover</span>
+        <span class="chip c-green"><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7l3 2.2-1.1 3.6h-3.8L9 9.2 12 7zM12 3v4M21 10l-6-.8M17.5 20l-3.6-7.2M6.5 20l3.6-7.2M3 10l6-.8"/></svg>Football fan</span>
+        <span class="chip c-violet"><svg class="icon" viewBox="0 0 24 24"><path d="M6 9h12a4.5 4.5 0 0 1 4.4 5.4l-.7 2.6a3 3 0 0 1-5.3 1.2L14.6 16H9.4l-1.8 2.2a3 3 0 0 1-5.3-1.2l-.7-2.6A4.5 4.5 0 0 1 6 9z"/><path d="M7.5 12v3M6 13.5h3"/><circle cx="16" cy="12.5" r=".6" fill="currentColor"/><circle cx="18.2" cy="14.5" r=".6" fill="currentColor"/></svg>Gamer</span>
+        <span class="chip c-orange"><svg class="icon" viewBox="0 0 24 24"><path d="M5 15c-1.5 1.2-2 5-2 5s3.8-.5 5-2M14 4c3-2 7-2 7-2s0 4-2 7l-8 8H7v-4l7-9z"/><circle cx="15" cy="9" r="2"/></svg>Future builder</span>
+        <span class="chip c-teal"><svg class="icon" viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V2H6.5A2.5 2.5 0 0 0 4 4.5v15z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg>Always learning</span>
+      </div>
     </div>
   </div>
 
-  <!-- STATS -->
-  <div class="stats">
-    <div class="wrap stats-grid">
-      <div class="stat"><b>03</b><span>Focus areas — web, bots, apps</span></div>
-      <div class="stat"><b>100%</b><span>AI-assisted learning &amp; building</span></div>
-      <div class="stat"><b>24/7</b><span>Curiosity, always switched on</span></div>
-      <div class="stat"><b>01</b><span>Goal — ship things people use</span></div>
-    </div>
-  </div>
-
-  <!-- SELECTED WORK -->
-  <section id="work">
+  <!-- PRESENT -->
+  <section id="present">
     <div class="wrap">
       <div class="section-head reveal">
-        <span class="kicker">Selected work</span>
-        <h2>Projects that taught me<br>how to ship.</h2>
-        <p>A few things I've designed and built end to end — the problem, my role, and what came out of it.</p>
+        <span class="kicker"><svg class="icon" viewBox="0 0 24 24" style="color:var(--orange)"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>My present</span>
+        <h2>Where I am <span class="grad-text">right now.</span></h2>
       </div>
+      <p class="present-lead reveal">Right now, I'm a <b>student in Kurigram, Bangladesh</b> — studying, learning, and figuring out who I want to become. My days are simple, but my mind is always busy: new ideas, new questions, and small digital things I create for the joy of it, with a little help from AI. <b>The present may be small, but it's where every big future begins.</b></p>
 
-      <div class="work-list">
-        <article class="work reveal">
-          <div class="work-visual" aria-hidden="true">
-            <div class="mock">
-              <div class="mock-bar"><i></i><i></i><i></i></div>
-              <div class="chat">
-                <div class="bubble them">Can you help me with this task?</div>
-                <div class="bubble me">Done. Anything else?</div>
-                <div class="bubble them">That was fast. Thank you!</div>
-              </div>
-            </div>
-          </div>
-          <div class="work-body">
-            <div class="work-meta"><span class="badge">Bot development</span><span class="badge">Automation</span></div>
-            <h3>Personal Assistant Bot</h3>
-            <p>A conversational bot that handles everyday commands and repetitive tasks automatically, so people get answers in seconds instead of waiting.</p>
-            <ul class="work-points">
-              <li><svg class="icon" viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg>Command system designed to be simple for first-time users</li>
-              <li><svg class="icon" viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg>Help flows and error handling built from real feedback</li>
-              <li><svg class="icon" viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg>Iterated through many small releases and fixes</li>
-            </ul>
-            <div class="tags"><span class="tag">JavaScript</span><span class="tag">Node.js</span><span class="tag">APIs</span></div>
-          </div>
+      <div class="present-grid">
+        <article class="card a-sky reveal">
+          <div class="icon-badge"><svg class="icon" viewBox="0 0 24 24"><path d="M22 9L12 4 2 9l10 5 10-5z"/><path d="M6 11.5V16c0 1.7 2.7 3 6 3s6-1.3 6-3v-4.5"/></svg></div>
+          <h3>Student life</h3>
+          <p>Classes, books and exams — building my foundation, one lesson at a time.</p>
         </article>
-
-        <article class="work reveal">
-          <div class="work-visual" aria-hidden="true">
-            <div class="mock">
-              <div class="mock-bar"><i></i><i></i><i></i></div>
-              <div class="mock-qr">
-                <i class="on"></i><i></i><i class="on"></i><i></i><i class="on"></i>
-                <i></i><i class="on"></i><i></i><i class="on"></i><i></i>
-                <i class="on"></i><i></i><i class="on"></i><i></i><i class="on"></i>
-                <i></i><i class="on"></i><i></i><i class="on"></i><i></i>
-                <i class="on"></i><i></i><i class="on"></i><i></i><i class="on"></i>
-              </div>
-              <div class="mock-line w60" style="margin-inline:auto"></div>
-              <div class="mock-line w40" style="margin-inline:auto"></div>
-            </div>
-          </div>
-          <div class="work-body">
-            <div class="work-meta"><span class="badge">Web utility</span><span class="badge">Tool design</span></div>
-            <h3>QR Code Utility</h3>
-            <p>A focused little tool for generating and working with QR codes — built to explore how a single-purpose utility can feel fast, clear and effortless.</p>
-            <ul class="work-points">
-              <li><svg class="icon" viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg>Minimal interface with zero learning curve</li>
-              <li><svg class="icon" viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg>Demo-driven development to test ideas quickly</li>
-              <li><svg class="icon" viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg>Clean structure that's easy to extend</li>
-            </ul>
-            <div class="tags"><span class="tag">JavaScript</span><span class="tag">UI design</span><span class="tag">Prototyping</span></div>
-          </div>
+        <article class="card a-green reveal">
+          <div class="icon-badge"><svg class="icon" viewBox="0 0 24 24"><path d="M3 10.5L12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M9.5 21v-6h5v6"/></svg></div>
+          <h3>Small-town roots</h3>
+          <p>Kurigram is home. Simple life, real people, and values I'll carry everywhere.</p>
         </article>
-
-        <article class="work reveal">
-          <div class="work-visual" aria-hidden="true">
-            <div class="mock">
-              <div class="mock-bar"><i></i><i></i><i></i></div>
-              <div class="mock-line dark"></div>
-              <div class="mock-line w80"></div>
-              <div class="mock-line w60"></div>
-              <div class="mock-row">
-                <span class="mock-chip"><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.7 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3z"/></svg></span>
-                <span class="mock-chip"><svg class="icon" viewBox="0 0 24 24"><rect x="4" y="8" width="16" height="12" rx="3"/><path d="M12 8V4M8 4h8"/><circle cx="9" cy="14" r="1" fill="currentColor"/><circle cx="15" cy="14" r="1" fill="currentColor"/></svg></span>
-                <span class="mock-chip"><svg class="icon" viewBox="0 0 24 24"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg></span>
-              </div>
-            </div>
-          </div>
-          <div class="work-body">
-            <div class="work-meta"><span class="badge">Web design</span><span class="badge">Development</span></div>
-            <h3>Personal Portfolio Website</h3>
-            <p>This very site — a professional one-page portfolio with a restrained monochrome palette, careful typography and a layout that works beautifully on any screen.</p>
-            <ul class="work-points">
-              <li><svg class="icon" viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg>One consistent colour scheme, no visual noise</li>
-              <li><svg class="icon" viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg>Fully responsive, mobile-first layout</li>
-              <li><svg class="icon" viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg>Hand-crafted SVG icons throughout</li>
-            </ul>
-            <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div>
-          </div>
+        <article class="card a-violet reveal">
+          <div class="icon-badge"><svg class="icon" viewBox="0 0 24 24"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-4 10.5c.8.7 1 1.5 1 2.5h6c0-1 .2-1.8 1-2.5A6 6 0 0 0 12 3z"/></svg></div>
+          <h3>Curious mind</h3>
+          <p>I ask "how does this work?" about everything — then I try to build it myself.</p>
+        </article>
+        <article class="card a-pink reveal">
+          <div class="icon-badge"><svg class="icon" viewBox="0 0 24 24"><path d="M12 21C7 16.5 3 13.3 3 9.3A4.8 4.8 0 0 1 12 6a4.8 4.8 0 0 1 9 3.3c0 4-4 7.2-9 11.7z"/></svg></div>
+          <h3>Simple joys</h3>
+          <p>Music in my ears, football on match day, a good game at night. That's enough.</p>
         </article>
       </div>
     </div>
   </section>
 
-  <!-- SERVICES -->
-  <section id="services">
+  <!-- DREAM -->
+  <section id="dream">
     <div class="wrap">
       <div class="section-head reveal">
-        <span class="kicker">Services</span>
-        <h2>What I can build<br>for you.</h2>
-        <p>Small scope, honest work. If you have an idea that fits in one of these boxes, we should talk.</p>
+        <span class="kicker"><svg class="icon" viewBox="0 0 24 24" style="color:var(--pink)"><path d="M20 13.5A8.5 8.5 0 1 1 10.5 4a7 7 0 0 0 9.5 9.5z"/></svg>My dream</span>
+        <h2>What I dream of <span class="grad-text">becoming.</span></h2>
+        <p>Dreams are free — so I dream honestly, and then I work quietly to deserve them.</p>
       </div>
-      <div class="grid-3">
-        <article class="card reveal">
-          <span class="num">01</span>
-          <div class="icon-badge"><svg class="icon" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="14" rx="2.5"/><path d="M3 8.5h18M8 21h8"/></svg></div>
-          <h3>Websites</h3>
-          <p>Clean, modern websites that load fast and look professional on every device.</p>
+
+      <div class="dream-banner reveal">
+        <svg class="icon ghost" viewBox="0 0 24 24"><path d="M5 15c-1.5 1.2-2 5-2 5s3.8-.5 5-2M14 4c3-2 7-2 7-2s0 4-2 7l-8 8H7v-4l7-9z"/><circle cx="15" cy="9" r="2"/></svg>
+        <small>The big dream</small>
+        <h3>To build things that help people — and make my family proud.</h3>
+        <p>One day, I want my small experiments to grow into real products that make life easier for others. And I want the people who believed in me to smile and say: "He did it."</p>
+      </div>
+
+      <div class="grid-4" style="margin-top:22px">
+        <article class="card a-pink reveal">
+          <div class="icon-badge"><svg class="icon" viewBox="0 0 24 24"><path d="M12 21C7 16.5 3 13.3 3 9.3A4.8 4.8 0 0 1 12 6a4.8 4.8 0 0 1 9 3.3c0 4-4 7.2-9 11.7z"/></svg></div>
+          <h3>Family pride</h3>
+          <p>Success means nothing if the people I love aren't happy beside me.</p>
+        </article>
+        <article class="card a-violet reveal">
+          <div class="icon-badge"><svg class="icon" viewBox="0 0 24 24"><path d="M5 15c-1.5 1.2-2 5-2 5s3.8-.5 5-2M14 4c3-2 7-2 7-2s0 4-2 7l-8 8H7v-4l7-9z"/><circle cx="15" cy="9" r="2"/></svg></div>
+          <h3>Create &amp; help</h3>
+          <p>Websites, bots and apps that solve real problems for real people.</p>
+        </article>
+        <article class="card a-teal reveal">
+          <div class="icon-badge"><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5 5-2z"/><circle cx="12" cy="12" r=".8" fill="currentColor"/></svg></div>
+          <h3>See the world</h3>
+          <p>Travel beyond my hometown, meet new people, collect new stories.</p>
+        </article>
+        <article class="card a-orange reveal">
+          <div class="icon-badge"><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></div>
+          <h3>Peaceful success</h3>
+          <p>Not just rich or famous — a calm, honest, meaningful life.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FUTURE -->
+  <section id="future">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="kicker"><svg class="icon" viewBox="0 0 24 24" style="color:var(--teal)"><path d="M5 19c6 0 14-6 14-14"/><path d="M13 5h6v6"/><circle cx="5" cy="19" r="2"/></svg>My future</span>
+        <h2>The road <span class="grad-text">I'm walking.</span></h2>
+        <p>No shortcuts. Just a direction, and the patience to keep moving.</p>
+      </div>
+
+      <div class="timeline">
+        <article class="moment reveal">
+          <div class="moment-dot a-sky"><svg class="icon" viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V2H6.5A2.5 2.5 0 0 0 4 4.5v15z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg></div>
+          <small>Now</small>
+          <h3>Learn deeply</h3>
+          <p>Finish my studies strong while teaching myself how the digital world really works.</p>
           <ul>
-            <li><svg class="icon" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>Personal &amp; portfolio sites</li>
-            <li><svg class="icon" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>Landing pages</li>
-            <li><svg class="icon" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>Small web tools</li>
+            <li><svg class="icon" viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg>Study with full focus</li>
+            <li><svg class="icon" viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg>Keep creating small things</li>
+            <li><svg class="icon" viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg>Stay curious, stay humble</li>
           </ul>
         </article>
-        <article class="card reveal">
-          <span class="num">02</span>
-          <div class="icon-badge"><svg class="icon" viewBox="0 0 24 24"><rect x="4" y="8" width="16" height="12" rx="3"/><path d="M12 8V4M8 4h8"/><circle cx="9" cy="14" r="1" fill="currentColor"/><circle cx="15" cy="14" r="1" fill="currentColor"/><path d="M9.5 17.5h5"/></svg></div>
-          <h3>Bots &amp; automation</h3>
-          <p>Helpful bots that answer questions, organise information and automate repetitive work.</p>
+        <article class="moment reveal">
+          <div class="moment-dot a-pink"><svg class="icon" viewBox="0 0 24 24"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3z"/><path d="M19 15l.9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9L19 15z"/></svg></div>
+          <small>Next</small>
+          <h3>Grow into a builder</h3>
+          <p>Turn hobbies into real ability — bigger ideas, better craft, people who trust my work.</p>
           <ul>
-            <li><svg class="icon" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>Chat &amp; community bots</li>
-            <li><svg class="icon" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>Task automation</li>
-            <li><svg class="icon" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>API integrations</li>
+            <li><svg class="icon" viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg>Master my craft step by step</li>
+            <li><svg class="icon" viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg>Help others with what I know</li>
+            <li><svg class="icon" viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg>Earn my first real success</li>
           </ul>
         </article>
-        <article class="card reveal">
-          <span class="num">03</span>
-          <div class="icon-badge"><svg class="icon" viewBox="0 0 24 24"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg></div>
-          <h3>Apps &amp; prototypes</h3>
-          <p>Small app ideas turned into working prototypes you can tap, test and improve.</p>
+        <article class="moment reveal">
+          <div class="moment-dot a-orange"><svg class="icon" viewBox="0 0 24 24"><path d="M8 21h8M12 17v4M7 4h10v6a5 5 0 0 1-10 0V4z"/><path d="M7 6H4a1 1 0 0 0-1 1c0 2.2 1.8 4 4 4M17 6h3a1 1 0 0 1 1 1c0 2.2-1.8 4-4 4"/></svg></div>
+          <small>Someday</small>
+          <h3>Give back</h3>
+          <p>Stand on my own feet, support my family, and open doors for students like me.</p>
           <ul>
-            <li><svg class="icon" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>Android utilities</li>
-            <li><svg class="icon" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>Idea prototyping</li>
-            <li><svg class="icon" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>AI-assisted builds</li>
+            <li><svg class="icon" viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg>Make my family proud</li>
+            <li><svg class="icon" viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg>Build something of my own</li>
+            <li><svg class="icon" viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg>Inspire the next dreamer</li>
           </ul>
         </article>
       </div>
     </div>
   </section>
 
-  <!-- ABOUT -->
-  <section id="about">
+  <!-- CHOICES -->
+  <section id="choices">
     <div class="wrap">
       <div class="section-head reveal">
-        <span class="kicker">About</span>
-        <h2>A student first,<br>a builder always.</h2>
-      </div>
-      <div class="about-grid">
-        <article class="about-main reveal">
-          <h3>Learning by making things real.</h3>
-          <p>I'm <b>Maruf</b>, a student from <b>Kurigram, Bangladesh</b>. Between classes and everyday life, I spend my free time building small digital products — a website here, a bot there, an app whenever an idea won't leave me alone.</p>
-          <p>AI is my favourite building partner. It helps me learn faster, write better code, fix mistakes and ship things I couldn't have built alone. But the ideas, the taste and the decisions are mine — every project is a lesson I chose for myself.</p>
-          <p>My goal is simple: keep building, keep improving, and one day turn these small experiments into products that genuinely help people.</p>
-        </article>
-        <article class="facts reveal">
-          <h3>Quick facts</h3>
-          <div class="fact"><span>Name</span><b>Maruf</b></div>
-          <div class="fact"><span>Based in</span><b>Kurigram, Bangladesh</b></div>
-          <div class="fact"><span>Currently</span><b>Student</b></div>
-          <div class="fact"><span>Focus</span><b>Websites, bots &amp; apps</b></div>
-          <div class="fact"><span>Approach</span><b>AI-assisted development</b></div>
-          <div class="fact"><span>Availability</span><b>Open to small projects</b></div>
-        </article>
+        <span class="kicker"><svg class="icon" viewBox="0 0 24 24" style="color:var(--violet)"><path d="M12 21C7 16.5 3 13.3 3 9.3A4.8 4.8 0 0 1 12 6a4.8 4.8 0 0 1 9 3.3c0 4-4 7.2-9 11.7z"/></svg>My choices</span>
+        <h2>Things I <span class="grad-text">love.</span></h2>
+        <p>A person is also what he chooses to love. These are mine.</p>
       </div>
 
-      <div class="process">
-        <article class="step reveal"><b>01</b><h3>Understand</h3><p>Start with the real problem — who it's for and what "done" looks like.</p></article>
-        <article class="step reveal"><b>02</b><h3>Design</h3><p>Sketch a clean, simple experience before writing a single line of code.</p></article>
-        <article class="step reveal"><b>03</b><h3>Build</h3><p>Build in small steps with AI assistance, testing as I go.</p></article>
-        <article class="step reveal"><b>04</b><h3>Ship &amp; improve</h3><p>Release it, listen to feedback, and make the next version better.</p></article>
-      </div>
-    </div>
-  </section>
-
-  <!-- SKILLS -->
-  <section id="skills">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <span class="kicker">Skills</span>
-        <h2>Tools I work with.</h2>
-        <p>An honest list — only what I've actually used to build and ship things.</p>
-      </div>
-      <div class="skills-grid">
-        <article class="skill-group reveal">
-          <h3><svg class="icon" viewBox="0 0 24 24"><path d="M8 6l-5 6 5 6M16 6l5 6-5 6"/></svg>Languages</h3>
-          <div class="skill-list">
-            <span class="skill">JavaScript</span><span class="skill">HTML</span><span class="skill">CSS</span>
-          </div>
-        </article>
-        <article class="skill-group reveal">
-          <h3><svg class="icon" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg>Building</h3>
-          <div class="skill-list">
-            <span class="skill">Node.js</span><span class="skill">Android</span><span class="skill">APIs</span><span class="skill">Automation</span><span class="skill">Responsive design</span>
-          </div>
-        </article>
-        <article class="skill-group reveal">
-          <h3><svg class="icon" viewBox="0 0 24 24"><path d="M14.7 6.3a4.5 4.5 0 0 0-6 6L3 18l3 3 5.7-5.7a4.5 4.5 0 0 0 6-6L14 13l-3-3 3.7-3.7z"/></svg>Workflow</h3>
-          <div class="skill-list">
-            <span class="skill">AI-assisted development</span><span class="skill">Version control</span><span class="skill">Web deployment</span><span class="skill">Rapid prototyping</span>
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- INTERESTS -->
-  <section id="interests">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <span class="kicker">Beyond code</span>
-        <h2>The person behind<br>the projects.</h2>
-        <p>Work matters, but so does life around it. These are the things that keep me balanced and inspired.</p>
-      </div>
-      <div class="interests">
-        <article class="interest reveal">
-          <small>Music</small>
+      <div class="choices">
+        <article class="card choice a-pink reveal">
+          <div class="icon-badge"><svg class="icon" viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></div>
+          <small>Favourite music</small>
           <h3>Always on repeat</h3>
-          <p>The right song makes studying lighter, coding smoother and long days shorter.</p>
+          <p>The songs that keep me company while I study, think and dream a little.</p>
           <svg class="icon ghost" viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
         </article>
-        <article class="interest reveal">
-          <small>Football</small>
-          <h3>Match day energy</h3>
-          <p>Football is pure emotion — the players, the team, the ninety minutes that matter.</p>
+        <article class="card choice a-green reveal">
+          <div class="icon-badge"><svg class="icon" viewBox="0 0 24 24"><path d="M12 3l2.5 5.3 5.5.7-4 4 1 5.7-5-2.8-5 2.8 1-5.7-4-4 5.5-.7L12 3z"/></svg></div>
+          <small>Favourite player</small>
+          <h3>The one I cheer for</h3>
+          <p>Every fan has that one player whose every touch feels like magic.</p>
           <svg class="icon ghost" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7l3 2.2-1.1 3.6h-3.8L9 9.2 12 7zM12 3v4M21 10l-6-.8M17.5 20l-3.6-7.2M6.5 20l3.6-7.2M3 10l6-.8"/></svg>
         </article>
-        <article class="interest reveal">
-          <small>Gaming</small>
+        <article class="card choice a-sky reveal">
+          <div class="icon-badge"><svg class="icon" viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.6-3 8.4-7 10-4-1.6-7-5.4-7-10V6l7-3z"/><path d="M12 8v8M8.5 11h7"/></svg></div>
+          <small>Favourite team</small>
+          <h3>My team, always</h3>
+          <p>Win or lose, match day is match day. Loyalty isn't negotiable.</p>
+          <svg class="icon ghost" viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.6-3 8.4-7 10-4-1.6-7-5.4-7-10V6l7-3z"/></svg>
+        </article>
+        <article class="card choice a-violet reveal">
+          <div class="icon-badge"><svg class="icon" viewBox="0 0 24 24"><path d="M6 9h12a4.5 4.5 0 0 1 4.4 5.4l-.7 2.6a3 3 0 0 1-5.3 1.2L14.6 16H9.4l-1.8 2.2a3 3 0 0 1-5.3-1.2l-.7-2.6A4.5 4.5 0 0 1 6 9z"/><path d="M7.5 12v3M6 13.5h3"/><circle cx="16" cy="12.5" r=".6" fill="currentColor"/><circle cx="18.2" cy="14.5" r=".6" fill="currentColor"/></svg></div>
+          <small>Favourite game</small>
           <h3>How I recharge</h3>
-          <p>After study and building, a good game is my favourite way to reset and relax.</p>
-          <svg class="icon ghost" viewBox="0 0 24 24"><path d="M6 9h12a4.5 4.5 0 0 1 4.4 5.4l-.7 2.6a3 3 0 0 1-5.3 1.2L14.6 16H9.4l-1.8 2.2a3 3 0 0 1-5.3-1.2l-.7-2.6A4.5 4.5 0 0 1 6 9z"/><path d="M7.5 12v3M6 13.5h3"/><circle cx="16" cy="12.5" r=".6" fill="currentColor"/><circle cx="18.2" cy="14.5" r=".6" fill="currentColor"/></svg>
+          <p>After study and thinking, a good game is my favourite way to relax.</p>
+          <svg class="icon ghost" viewBox="0 0 24 24"><path d="M6 9h12a4.5 4.5 0 0 1 4.4 5.4l-.7 2.6a3 3 0 0 1-5.3 1.2L14.6 16H9.4l-1.8 2.2a3 3 0 0 1-5.3-1.2l-.7-2.6A4.5 4.5 0 0 1 6 9z"/></svg>
         </article>
       </div>
     </div>
   </section>
 
-  <!-- CONTACT -->
-  <section id="contact" class="contact">
+  <!-- BELIEFS -->
+  <section id="beliefs">
+    <div class="wrap">
+      <div class="section-head center reveal">
+        <span class="kicker"><svg class="icon" viewBox="0 0 24 24" style="color:var(--orange)"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3z"/></svg>What I believe</span>
+        <h2>Values I <span class="grad-text">live by.</span></h2>
+      </div>
+      <div class="beliefs">
+        <article class="card belief a-teal reveal">
+          <div class="icon-badge"><svg class="icon" viewBox="0 0 24 24"><path d="M12 22c5-2 8-6.5 8-12V5l-8-3-8 3v5c0 5.5 3 10 8 12z"/><path d="M9 11.5l2 2 4-4.5"/></svg></div>
+          <h3>Honesty</h3>
+          <p>Be real, even when it's harder.</p>
+        </article>
+        <article class="card belief a-orange reveal">
+          <div class="icon-badge"><svg class="icon" viewBox="0 0 24 24"><path d="M12 3c1 4-4 6-4 10a4.5 4.5 0 0 0 9 0c0-2-1-3.5-2-5-.3 1.2-1 2-2 2.5C13.5 7.5 13 5 12 3z"/><path d="M12 21a6.5 6.5 0 0 1-6.5-6.5c0-1 .2-2 .7-3"/></svg></div>
+          <h3>Hard work</h3>
+          <p>Dreams need daily effort.</p>
+        </article>
+        <article class="card belief a-sky reveal">
+          <div class="icon-badge"><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+          <h3>Patience</h3>
+          <p>Good things take their time.</p>
+        </article>
+        <article class="card belief a-pink reveal">
+          <div class="icon-badge"><svg class="icon" viewBox="0 0 24 24"><path d="M12 21C7 16.5 3 13.3 3 9.3A4.8 4.8 0 0 1 12 6a4.8 4.8 0 0 1 9 3.3c0 4-4 7.2-9 11.7z"/></svg></div>
+          <h3>Gratitude</h3>
+          <p>Never forget who helped you.</p>
+        </article>
+      </div>
+      <p class="motto reveal"><span class="mark">“</span>Small steps every day beat big dreams with no action.<span class="mark">”</span></p>
+    </div>
+  </section>
+
+  <!-- CONNECT -->
+  <section id="connect" class="contact">
     <div class="wrap">
       <div class="contact-box reveal">
-        <span class="kicker">Contact</span>
-        <h2>Have an idea? Let's build something small and wonderful.</h2>
-        <p>Whether it's a website, a bot, an app — or just a conversation about music, football and games — my inbox is open.</p>
-        <div class="contact-actions">
-          <a class="btn btn-light" href="mailto:yourmarufb@gmail.com">Email me
-            <svg class="icon" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-          <a class="btn btn-outline-light" href="https://www.instagram.com/itzmaruf_7" target="_blank" rel="noopener">Message on Instagram</a>
-        </div>
+        <svg class="icon ghost" style="width:150px;height:150px;left:-34px;top:-34px" viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+        <svg class="icon ghost" style="width:170px;height:170px;right:-40px;bottom:-46px" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7l3 2.2-1.1 3.6h-3.8L9 9.2 12 7zM12 3v4M21 10l-6-.8M17.5 20l-3.6-7.2M6.5 20l3.6-7.2M3 10l6-.8"/></svg>
+        <h2>Let's be friends on this journey.</h2>
+        <p>Follow my present, cheer for my future, or just come talk about music, football and games.</p>
         <div class="socials">
           <a class="social" href="https://www.instagram.com/itzmaruf_7" target="_blank" rel="noopener">
             <svg class="icon" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".8" fill="currentColor" stroke="none"/></svg>
@@ -564,6 +453,9 @@
           <a class="social" href="https://www.threads.net/@marufvaiya_1718" target="_blank" rel="noopener">
             <svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M16 12v1.5a2.5 2.5 0 0 0 5 0V12a9 9 0 1 0-3.4 7"/></svg>
             Threads</a>
+          <a class="social" href="mailto:yourmarufb@gmail.com">
+            <svg class="icon" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3.5 7l8.5 6 8.5-6"/></svg>
+            Email</a>
         </div>
       </div>
     </div>
@@ -572,20 +464,18 @@
 
 <footer>
   <div class="wrap footer-row">
-    <span class="wordmark">Maruf<span style="color:var(--faint)">.</span></span>
-    <span>© <span id="year"></span> Maruf · Kurigram, Bangladesh · Built with care and AI assistance</span>
+    <span class="wordmark">Maruf<span>.</span></span>
+    <span>© <span id="year"></span> Maruf · Kurigram, Bangladesh · Present · Dream · Future</span>
     <a class="to-top" href="#top">Back to top
       <svg class="icon" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a>
   </div>
 </footer>
 
 <script>
-  // Reveal on scroll
   const io = new IntersectionObserver(entries => {
     entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); } });
   }, { threshold: 0.1 });
   document.querySelectorAll('.reveal').forEach(el => io.observe(el));
-
   document.getElementById('year').textContent = new Date().getFullYear();
 </script>
 </body>

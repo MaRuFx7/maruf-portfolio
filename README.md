@@ -1,28 +1,20 @@
-# Maruf — Personal Portfolio
+# Maruf — My Present, My Dream, My Future
 
-A professional one-page portfolio for **Maruf**, a student builder from Kurigram, Bangladesh who creates websites, bots and small apps with AI-assisted development.
+A personal portfolio for **Maruf**, a student from Kurigram, Bangladesh. This is not a work portfolio — there are no project, skill or work sections. It is about his present life, his dreams, his future plans and the choices he loves.
 
 Live site: https://maruf-portfolio-iota.vercel.app
 
 ## Design
 
-- One fixed colour scheme: warm off-white, ink black and soft greys — no theme toggle
-- No photograph and no letter logo; typography and abstract SVG artwork carry the design
-- Inline SVG icons throughout, no tap highlight on mobile
-- Two fonts only (Sora for headings, Inter for body), generous whitespace, consistent spacing
+- Colour-graded palette: deep violet night background with sunset pink/orange, teal, sky and green gradient accents
+- Many different inline SVG symbols (music, football, gamepad, rocket, moon, stars, trophy and more), including floating hero symbols
+- No photograph, no letter logo, one fixed theme with no day/night toggle
+- No tap highlight on mobile, fully responsive
 
 ## Sections
 
-Hero · Stats · Selected work (case-study style) · Services · About · Process · Skills · Interests (music, football, gaming) · Contact with social links
+Hero · My Present · My Dream · My Future (Now → Next → Someday) · My Choices (favourite music, football player, football team, game) · What I Believe · Connect (Instagram, Facebook, Threads, Email)
 
 ## Tech
 
 Plain HTML, CSS and JavaScript in a single `index.html` — no build step. Deployed on Vercel.
-
-## Run locally
-
-Open `index.html` in any browser, or serve the folder:
-
-```bash
-npx serve .
-```
