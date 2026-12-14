@@ -1,17 +1,19 @@
 # Maruf — Personal Portfolio
 
-A modern black, white and light-grey personal portfolio for **Maruf**, a student from Kurigram, Bangladesh who builds small websites, bots and apps with the help of AI.
+A professional one-page portfolio for **Maruf**, a student builder from Kurigram, Bangladesh who creates websites, bots and small apps with AI-assisted development.
 
-## What's inside
+Live site: https://maruf-portfolio-iota.vercel.app
 
-- Hero with typing effect and portrait
-- About / personal life details and quick facts
-- What I build — websites, bots & automation, apps
-- Projects — MaRuF-BoT and prime-qr
-- Favourites — music, football player, football team and game
-- Social links — GitHub, Instagram, Facebook and Threads
-- Light / dark mode toggle (still strictly black, white and grey)
+## Design
+
+- One fixed colour scheme: warm off-white, ink black and soft greys — no theme toggle
+- No photograph and no letter logo; typography and abstract SVG artwork carry the design
 - Inline SVG icons throughout, no tap highlight on mobile
+- Two fonts only (Sora for headings, Inter for body), generous whitespace, consistent spacing
+
+## Sections
+
+Hero · Stats · Selected work (case-study style) · Services · About · Process · Skills · Interests (music, football, gaming) · Contact with social links
 
 ## Tech
 
